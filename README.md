@@ -127,6 +127,9 @@ The supplied workshop photos were background-edited at the owner's request.
 Their square ivory-background versions provide 400/800/1200px WebP and JPG.
 Captions disclose background editing; no invented side views, loose-parts photos,
 packaging or assembly sequence were added. Original photos and overseas research
-stay outside the public repository. Main product data are in HTML, with accurate
-Product semantic data, breadcrumbs and an ItemList for the collection. There are
-no offers, prices or reviews, so Product rich-result eligibility is not asserted.
+stay outside the public repository. Main product data, including the confirmed piece counts, remain in visible HTML.
+The quote-only detail pages use WebPage, primary ImageObject and BreadcrumbList
+markup, consistent with the existing inquiry pages; the collection uses ItemList.
+Product rich-result markup is deferred until genuine public offers or qualifying
+reviews exist. Google live testing flagged the initial offer-free Product nodes
+as ineligible, so those nodes were removed rather than inventing commercial data.
