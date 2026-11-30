@@ -78,6 +78,20 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
   assert.equal(s.picker.value,'');assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
   s.interest.value='Multiple products';s.interest.listeners.change();assert.match(s.context.textContent,/identify the products/);cases++;
 
+  for (const product of ["Sunflower Highland Cow 3D Printed Assembly Kit", "Scottish Highland Cow Bagpiper 3D Printed Assembly Kit", "Yorkshire Terrier 3D Printed Assembly Kit"]) {
+    s=setup({query:'?product='+encodeURIComponent(product)+'&variant=gold-b'});
+    assert.equal(s.interest.value,product);
+    assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
+    await s.submitForm();
+    assert.equal(s.subject.value,'Wholesale inquiry: '+product);
+    assert.deepEqual(Object.keys(s.calls[0][1].body.values).sort(),['_subject','interest']);
+    assert.equal(s.calls[0][1].body.values.interest,product);cases++;
+    s=setup({query:'?product=2027%20Graduation%20Keychain&variant=rose-gold-d'});
+    s.interest.value=product;s.interest.listeners.change();
+    assert.equal(s.picker.value,'');assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
+    s.window.listeners.popstate();assert.equal(s.interest.value,product);cases++;
+  }
+
   s=setup();const click=s.document.listeners.click[0];
   click({target:{closest:()=>({href:'mailto:sales@gildngrove.com'})}});
   click({target:{closest:()=>({href:'https://www.gildngrove.com/?product=Multiple%20products#contact'})}});
