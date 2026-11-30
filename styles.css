@@ -711,3 +711,16 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
 @media (min-width: 681px) {
   .squishy-gallery figure:last-child { grid-column: 1 / -1; max-width: 800px; justify-self: center; }
 }
+
+/* 3D printed kits: separate product format, shared brand and responsive layout. */
+.printed-kit-card .catalog-tag { color: var(--orange-dark); font-size: 14px; line-height: 1.5; margin: 0 0 10px; }
+.printed-kit-card .catalog-summary { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 20px; }
+.printed-kit-card .catalog-image, .printed-kit-page .product-main-image { background: #f7f5ef; }
+.printed-kit-page .detail-specs dt, .printed-kit-page .product-main-image figcaption { font-size: 14px; }
+.printed-kit-page .kit-piece-label { display: block; font-size: .65em; line-height: 1.5; margin-top: 10px; color: var(--orange-dark); }
+.printed-kit-page .product-main-image > a { display: block; }
+.printed-kit-collection .size-table-wrap { overflow-x: auto; }
+@media (min-width: 1001px) {
+  .new-arrivals-grid.with-3d-kits { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .new-arrivals-grid.with-3d-kits .catalog-body { padding: 20px; }
+}

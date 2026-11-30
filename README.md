@@ -105,3 +105,28 @@ AI-edited illustrations. The squeeze sequence was omitted because its rebound
 footer lacked product-specific evidence. No rebound time, certifications, price,
 stock, customization or low-age suitability are asserted. Internal supplier
 screenshots and planning files are not release assets.
+
+
+## 3D printed animal assembly kits (2026-11-30)
+
+The new collection `/collections/3d-printed-animal-kits` links three separate
+product pages: Sunflower Highland Cow (31 pieces), Scottish Highland Cow Bagpiper
+(26 pieces), and Yorkshire Terrier (23 pieces). The owner confirmed that all
+three are 3D printed kits that can be assembled and disassembled. These facts
+supersede overseas listings for different versions. Actual material, dimensions,
+net weight, itemized accessories, instructions, shipping assembly state, age,
+packaging and commercial terms remain per inquiry.
+
+Product cards link from New Arrivals and the full collection, whose new
+3D Printed Kits filter is distinct from Building Block Gifts. Inquiry option
+values exactly match the full English product names (without piece counts).
+The existing script discovers these choices from the select; script.js,
+Formspree endpoint, keychain variant mapping, and analytics setup are unchanged.
+
+The supplied workshop photos were background-edited at the owner's request.
+Their square ivory-background versions provide 400/800/1200px WebP and JPG.
+Captions disclose background editing; no invented side views, loose-parts photos,
+packaging or assembly sequence were added. Original photos and overseas research
+stay outside the public repository. Main product data are in HTML, with accurate
+Product semantic data, breadcrumbs and an ItemList for the collection. There are
+no offers, prices or reviews, so Product rich-result eligibility is not asserted.
