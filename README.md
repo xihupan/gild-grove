@@ -133,3 +133,14 @@ markup, consistent with the existing inquiry pages; the collection uses ItemList
 Product rich-result markup is deferred until genuine public offers or qualifying
 reviews exist. Google live testing flagged the initial offer-free Product nodes
 as ineligible, so those nodes were removed rather than inventing commercial data.
+
+
+## Search wording follow-up (2026-12-01)
+
+The graduation series now explicitly introduces Class of 2027 disc choices alongside
+My Story and I Graduated options; all ten remain 2027 keychains. The existing tin
+procurement FAQ now names bulk Nativity inquiries while retaining the separate
+Jewish-themed design and per-design confirmation of supply and minimum quantities.
+Only those two pages and their sitemap modification dates changed for this round.
+The existing 3D comparison table, product types, stable URLs, variant IDs, shared
+script, styling and inquiry service remain unchanged. No GA4/GTM was connected.
