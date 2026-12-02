@@ -162,3 +162,28 @@ product pages. Itemized contents and other missing details remain per inquiry.
 Public prices, offers, stock claims and analytics setup remain unchanged. No
 private supplier files or quotation data are release assets. Existing URLs,
 inquiry values, shared scripts and styles are retained.
+
+
+## Six confirmed PLA assembly kits (2026-12-02 follow-up)
+
+This update supersedes earlier provisional building-block classifications and
+unknown specifications for the supplied otter, rose cow and coffee crow versions.
+All six animal models are PLA 3D printed assembly kits supplied unassembled in
+paper boxes. Each product page states its own confirmed dimensions, approximate
+net/packed weights and instruction arrangements. Yorkshire Terrier paper
+instructions require at least 150 kits of that model; video guidance is available.
+Coffee Crow instructions are not supplied. Product customization is unavailable.
+
+The single-design MOQ is 100 kits; all six designs may mix from 50 kits per
+design and 100 kits total. The main 3D collection now compares six models. The
+legacy animal-building-block collection remains a distinct otter/rose cow/crow
+theme subset with its original URL. Full-catalog filters show six 3D kits and
+three theme designs. Legacy product URLs, asset paths, inquiry values, product
+IDs, Formspree endpoint, keychain options, shared script and styles stay stable;
+visible labels reflect the corrected product type. The existing otter assembly
+video is retained. Unknown tools, itemized contents and shipping details are
+not inferred. No prices or GA4/GTM identifiers are added.
+
+The tin page already matches its confirmed shared specifications and separate
+200 single-design / 50-per-design and 200-total mixed minimums, so it is not
+rewritten in this update. Prior implementation sections above are historical.
