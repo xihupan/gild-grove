@@ -7,6 +7,7 @@ const source = fs.readFileSync(root+'script.js','utf8');
 const variants = fs.readFileSync(root+'assets/products/graduation-keychain-2027/options.js','utf8');
 const inquiryMarkup = fs.readFileSync(root+'index.html','utf8').match(/<select[^>]*id="interest"[^>]*>([\s\S]*?)<\/select>/)[1];
 const inquiryValues = Array.from(inquiryMarkup.matchAll(/<option value="([^"]*)"/g), match => match[1].replaceAll('&amp;', '&'));
+const inquiryLabels = new Map(Array.from(inquiryMarkup.matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g), match => [match[1], match[2]]));
 
 function element(extra={}) {
   return Object.assign({value:'',textContent:'',hidden:false,disabled:false,dataset:{},listeners:{},
@@ -78,7 +79,10 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
   assert.equal(s.picker.value,'');assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
   s.interest.value='Multiple products';s.interest.listeners.change();assert.match(s.context.textContent,/identify the products/);cases++;
 
-  for (const product of ["Sunflower Highland Cow 3D Printed Assembly Kit", "Scottish Highland Cow Bagpiper 3D Printed Assembly Kit", "Yorkshire Terrier 3D Printed Assembly Kit"]) {
+  for (const product of ["Sunflower Highland Cow 3D Printed Assembly Kit", "Scottish Highland Cow Bagpiper 3D Printed Assembly Kit", "Yorkshire Terrier 3D Printed Assembly Kit", "Heart-Holding Otter Building Block Set", "Rose Highland Cow Building Block Set", "Coffee Crow Building Block Set"]) {
+    // Legacy query values must still select the newly labelled PLA assembly models.
+    if (product.endsWith('Building Block Set')) assert.equal(inquiryLabels.get(product), product.replace('Building Block Set', '3D Printed Assembly Kit'));
+    else assert.ok(inquiryLabels.get(product).startsWith(product));
     s=setup({query:'?product='+encodeURIComponent(product)+'&variant=gold-b'});
     assert.equal(s.interest.value,product);
     assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
