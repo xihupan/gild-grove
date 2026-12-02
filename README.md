@@ -144,3 +144,21 @@ Jewish-themed design and per-design confirmation of supply and minimum quantitie
 Only those two pages and their sitemap modification dates changed for this round.
 The existing 3D comparison table, product types, stable URLs, variant IDs, shared
 script, styling and inquiry service remain unchanged. No GA4/GTM was connected.
+
+
+## Confirmed Sunflower kit and tin specifications (2026-12-02)
+
+The Sunflower Highland Cow page now publishes its confirmed PLA material,
+assembled measurements, net and packed weights, unassembled supply, paper-box
+packing, assembly guidance and order terms. The 3D collection identifies these
+as Sunflower-specific facts; the other two kit pages are unchanged.
+
+All three tin designs share confirmed tin external measurements, gross-weight
+range and order terms. Nativity Designs 01/02 and the separate Jewish-themed
+Design 03 retain their identities, images and design-specific contents boundaries.
+Single-design and mixed-design order minimums are stated separately on both
+product pages. Itemized contents and other missing details remain per inquiry.
+
+Public prices, offers, stock claims and analytics setup remain unchanged. No
+private supplier files or quotation data are release assets. Existing URLs,
+inquiry values, shared scripts and styles are retained.
