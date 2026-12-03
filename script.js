@@ -145,7 +145,13 @@ document.addEventListener('DOMContentLoaded', () => {
     catch (_) { /* The form still works when history state is unavailable. */ }
   };
   const contextDefault = 'Choose a product or describe what you are looking for in your message.';
-  const blockProducts = new Set(['Coffee Crow Building Block Set', 'Rose Highland Cow Building Block Set', 'Heart-Holding Otter Building Block Set']);
+  const animalKitProducts = new Set([
+    'Sunflower Highland Cow 3D Printed Assembly Kit',
+    'Scottish Highland Cow Bagpiper 3D Printed Assembly Kit',
+    'Yorkshire Terrier 3D Printed Assembly Kit',
+    'Coffee Crow Building Block Set', 'Rose Highland Cow Building Block Set',
+    'Heart-Holding Otter Building Block Set'
+  ]);
   const updateContext = () => {
     if (!context) return;
     const isKeychain = interest?.value === keychainProduct && keychainOptions.length;
@@ -164,8 +170,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (selectionNotice) { context.textContent = selectionNotice; return; }
     if (isKeychain) { context.textContent = 'Choose a color and design if known. Share your estimated quantity and destination; dimensions and packing details are available on request.'; return; }
-    if (interest?.value === 'Miniature Figurine Sets in Tins') context.textContent = 'For tin sets, mention Design 01, 02, or 03 in your message.';
-    else if (blockProducts.has(interest?.value)) context.textContent = 'Share your estimated quantity and destination, and ask us to confirm specifications, set contents and packing.';
+    if (interest?.value === 'Miniature Figurine Sets in Tins') context.textContent = 'For tin sets, mention Design 01, 02, or 03, the quantity of each design and destination. Single-design minimum: 200 units. Mixed designs: at least 50 per design and 200 total. Product customization is not available.';
+    else if (animalKitProducts.has(interest?.value)) {
+      const guidance = interest.value === 'Yorkshire Terrier 3D Printed Assembly Kit'
+        ? ' Video guidance is available; paper instructions require at least 150 Yorkshire Terrier kits, not 150 kits across a mixed order.'
+        : interest.value === 'Coffee Crow Building Block Set'
+          ? ' Coffee Crow assembly instructions are not supplied.' : '';
+      context.textContent = 'Share your estimated quantity and destination, including the quantity of each design. Single-design minimum: 100 kits. Mix any of the six animal kits from 50 per design and 100 total. Product customization is not available.' + guidance;
+    }
     else if (interest?.value === 'Multiple products') context.textContent = 'Please identify the products or designs you mean in your message.';
     else if (interest?.value) context.textContent = 'Include your preferred design, estimated quantity and destination in your message.';
     else context.textContent = contextDefault;
@@ -175,7 +187,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const aliases = {
       'Both new home and gift decor products': 'Multiple products',
       'Both pumpkin collections': 'Multiple products',
-      'Vintage Cat & Lady Figurines': 'Vintage Cat & Lady Resin Figurine'
+      'Vintage Cat & Lady Figurines': 'Vintage Cat & Lady Resin Figurine',
+      'Heart-Holding Otter 3D Printed Assembly Kit': 'Heart-Holding Otter Building Block Set',
+      'Rose Highland Cow 3D Printed Assembly Kit': 'Rose Highland Cow Building Block Set',
+      'Coffee Crow 3D Printed Assembly Kit': 'Coffee Crow Building Block Set'
     };
     const restoreInquiry = () => {
       let saved = null;
