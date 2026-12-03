@@ -85,6 +85,10 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
     else assert.ok(inquiryLabels.get(product).startsWith(product));
     s=setup({query:'?product='+encodeURIComponent(product)+'&variant=gold-b'});
     assert.equal(s.interest.value,product);
+    assert.match(s.context.textContent,/50 per design and 100 total/);
+    assert.match(s.context.textContent,/customization is not available/);
+    if (product.startsWith('Yorkshire')) assert.match(s.context.textContent,/150 Yorkshire Terrier kits, not 150 kits across a mixed order/);
+    if (product.startsWith('Coffee')) assert.match(s.context.textContent,/instructions are not supplied/);
     assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
     await s.submitForm();
     assert.equal(s.subject.value,'Wholesale inquiry: '+product);
@@ -95,6 +99,21 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
     assert.equal(s.picker.value,'');assert.ok(s.fields.every(f=>f.disabled&&f.value===''));
     s.window.listeners.popstate();assert.equal(s.interest.value,product);cases++;
   }
+
+  for (const label of ['Heart-Holding Otter', 'Rose Highland Cow', 'Coffee Crow']) {
+    s=setup({query:'?product='+encodeURIComponent(label+' 3D Printed Assembly Kit')});
+    assert.equal(s.interest.value,label+' Building Block Set');
+    assert.equal(inquiryLabels.get(s.interest.value),label+' 3D Printed Assembly Kit');
+    await s.submitForm();
+    assert.equal(s.calls[0][1].body.values.interest,label+' Building Block Set');cases++;
+  }
+  s=setup({query:'?product=Miniature%20Figurine%20Sets%20in%20Tins'});
+  assert.match(s.context.textContent,/Design 01, 02, or 03/);
+  assert.match(s.context.textContent,/50 per design and 200 total/);
+  assert.match(s.context.textContent,/customization is not available/);
+  s.interest.value='Yorkshire Terrier 3D Printed Assembly Kit';s.interest.listeners.change();
+  assert.match(s.context.textContent,/150 Yorkshire Terrier kits/);
+  s.window.listeners.popstate();assert.match(s.context.textContent,/150 Yorkshire Terrier kits/);cases++;
 
   s=setup();const click=s.document.listeners.click[0];
   click({target:{closest:()=>({href:'mailto:sales@gildngrove.com'})}});
