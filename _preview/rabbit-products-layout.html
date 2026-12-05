@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Rabbit product layout review</title>
+<style>body{font:16px Arial,sans-serif;margin:24px;background:#fbf6ee;color:#2a211c}label{font-weight:bold}select{font:inherit;padding:8px;margin:0 18px 18px 8px}main{display:flex;align-items:flex-start;gap:24px;overflow:auto;padding:12px 0}article{flex:none}h2{font-size:18px}iframe{display:block;width:375px;height:1700px;background:white;border:1px solid #ded3c5}#current{font-weight:bold}a{color:#9f3d23}</style></head>
+<body><h1>Rabbit product layout review</h1><p>Preview-only check. Product pages match the feature commit; this review page will not be merged into production.</p>
+<label for="width">Viewport width</label><select id="width"><option>375</option><option>390</option><option>768</option><option>1440</option></select><span id="current">375 px</span>
+<main><article><h2>Double Bunny Basket Organizer</h2><iframe id="double" title="Double Bunny Basket Organizer" src="/products/double-bunny-basket-organizer"></iframe></article><article><h2>Bunny Backpack Basket Holder</h2><iframe id="backpack" title="Bunny Backpack Basket Holder" src="/products/bunny-backpack-basket-holder"></iframe></article></main>
+<p><a href="/collections/home-gift-decor">Collection</a> · <a href="/">Homepage and inquiry form</a></p>
+<script>const picker=document.querySelector('#width');picker.addEventListener('change',()=>{document.querySelectorAll('iframe').forEach(frame=>frame.style.width=picker.value+'px');document.querySelector('#current').textContent=picker.value+' px';});</script></body></html>
