@@ -726,12 +726,12 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
 }
 
 /* Yarn holders: complete product images and shared craft-accessory presentation. */
-.yarn-holder-arrivals { margin-bottom: 32px; }
-.yarn-holder-card .catalog-image { aspect-ratio: 4 / 3; }
-.yarn-holder-card .catalog-image img { aspect-ratio: 4 / 3; object-fit: contain; }
+.yarn-holder-card .catalog-image { aspect-ratio: 1; }
+.yarn-holder-card .catalog-image img { aspect-ratio: 1; object-fit: contain; }
 .yarn-holder-card .catalog-tag { color: var(--orange-dark); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
 .yarn-holder-card .catalog-summary { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 20px; }
 .yarn-holder-page .product-main-image > a, .yarn-holder-gallery a { display: block; }
+.yarn-holder-page .yarn-holder-gallery img, .yarn-holder-page .yarn-holder-gallery figure:first-child img { height: auto; aspect-ratio: 1; object-fit: contain; }
 .yarn-holder-related { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; }
 .yarn-holder-page .detail-actions .button { max-width: 100%; text-align: center; }
 @media (max-width:680px) {
@@ -743,9 +743,8 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
 }
 
 /* Rabbit basket products (2026-12-06). Existing product styles remain scoped. */
-.rabbit-basket-arrivals { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 32px; }
-.rabbit-basket-card .catalog-image { aspect-ratio: 4 / 3; }
-.rabbit-basket-card .catalog-image img { height: 100%; aspect-ratio: auto; object-fit: contain; }
+.rabbit-basket-card .catalog-image { aspect-ratio: 1; }
+.rabbit-basket-card .catalog-image img { height: 100%; aspect-ratio: 1; object-fit: contain; }
 .rabbit-basket-card .catalog-tag { color: var(--orange-dark); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
 .rabbit-basket-card .catalog-summary { color: var(--muted); font-size: 14px; line-height: 1.6; margin-bottom: 12px; }
 .rabbit-card-size { color: var(--muted); font-size: 13px; line-height: 1.6; margin-bottom: 20px; }
@@ -762,5 +761,5 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
   .rabbit-basket-page .detail-actions .button { width: 100%; }
 }
 @media (max-width: 680px) {
-  .rabbit-basket-arrivals, .rabbit-basket-related, .rabbit-basket-gallery { grid-template-columns: 1fr; }
+  .rabbit-basket-related, .rabbit-basket-gallery { grid-template-columns: 1fr; }
 }

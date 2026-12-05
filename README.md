@@ -239,3 +239,23 @@ the full product names and receive separate guidance without animal-kit or tin
 MOQ rules. WebPage/ImageObject/BreadcrumbList follow the existing quote-page
 convention; no offers, prices, stock or reviews are invented. Run the existing
 inquiry regression suite for stubbed checks; do not send a live test inquiry.
+
+
+## Homepage selection and square collection images (2026-12-06)
+
+This update supersedes the homepage placement described above. New Arrivals
+contains exactly eight products in this order: Sunflower Highland Cow, Scottish
+Bagpiper Cow, Yorkshire Terrier, Highland Cow Squishy, Heart-Holding Otter,
+Rose Highland Cow, Coffee Crow and Miniature Figurine Sets in Tins. The original
+four-column desktop and two-column mobile layout is retained (one column at
+360px and below). All 18 product series remain in the full Collection and all
+existing inquiry choices remain available.
+
+The two rabbit baskets and three animal yarn holders appear in Collection and
+their detail pages. Their cards reuse the existing square main images with
+400/800 WebP and JPG variants; yarn-holder originals also support 1200 variants.
+Related cards and the sheep gallery preserve complete square compositions.
+Rabbit main images are not enlarged to 1200. Two 1200px yarn-holder JPEGs have
+been recompressed without changing dimensions or composition. Legacy horizontal
+card image URLs remain available for compatibility but are not used in HTML.
+No product dimensions, materials, MOQ rules, URLs or form behavior are changed.
