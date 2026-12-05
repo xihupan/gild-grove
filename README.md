@@ -212,3 +212,30 @@ Images are hosted locally under assets/products/yarn-holders/ with responsive
 The existing Formspree endpoint, field names, legacy products, keychain variants
 and analytics setup are retained. Run node tests/inquiry-regression.cjs for
 stubbed inquiry checks; do not send a live inquiry during verification.
+
+
+## Rabbit basket organizers (2026-12-06)
+
+Two separate tabletop decor inquiry pages introduce the Double Bunny Basket
+Organizer and Bunny Backpack Basket Holder. They appear in New Arrivals and
+the full collection, with existing Tabletop Decor and Seasonal Gifts filters.
+The collection contains 18 product series; existing yarn holders and kits stay.
+
+The owner approved the supplied image dimensions: double bunny approx. 10 cm
+across and 10 cm high; backpack bunny approx. 6.7 cm horizontally and 9 cm high.
+These are two directions shown in the size guides, not complete length/width/
+height measurements. No third dimension, material or manufacturing method is
+inferred. Supplied props, packing and commercial terms remain per inquiry.
+
+Only the six owner-supplied compositions are published, each with a main photo,
+rear view and size guide. Assets are local under assets/products/double-bunny-
+basket/ and assets/products/bunny-backpack-basket/. Main images provide 400/800
+WebP and JPG; only backpack rear and size-guide originals support 1200 exports.
+Overseas images and their conflicting dimensions are excluded. Original files
+and internal research are not release assets.
+
+The existing form endpoint and field names remain. Rabbit inquiry values match
+the full product names and receive separate guidance without animal-kit or tin
+MOQ rules. WebPage/ImageObject/BreadcrumbList follow the existing quote-page
+convention; no offers, prices, stock or reviews are invented. Run the existing
+inquiry regression suite for stubbed checks; do not send a live test inquiry.

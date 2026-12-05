@@ -741,3 +741,26 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
 @media (max-width:360px) {
   .yarn-holder-related { grid-template-columns: 1fr; }
 }
+
+/* Rabbit basket products (2026-12-06). Existing product styles remain scoped. */
+.rabbit-basket-arrivals { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 32px; }
+.rabbit-basket-card .catalog-image { aspect-ratio: 4 / 3; }
+.rabbit-basket-card .catalog-image img { height: 100%; aspect-ratio: auto; object-fit: contain; }
+.rabbit-basket-card .catalog-tag { color: var(--orange-dark); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
+.rabbit-basket-card .catalog-summary { color: var(--muted); font-size: 14px; line-height: 1.6; margin-bottom: 12px; }
+.rabbit-card-size { color: var(--muted); font-size: 13px; line-height: 1.6; margin-bottom: 20px; }
+.rabbit-basket-page .product-main-image > a, .rabbit-basket-gallery a { display: block; }
+.rabbit-basket-page .rabbit-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 24px 0 10px; }
+.rabbit-size-note { color: var(--muted); font-size: 14px; }
+.rabbit-basket-page .rabbit-basket-gallery img, .rabbit-basket-page .rabbit-basket-gallery figure:first-child img { height: auto; aspect-ratio: 1; object-fit: contain; }
+.rabbit-basket-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rabbit-basket-related { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; }
+.rabbit-basket-page #size-guide { scroll-margin-top: 24px; }
+.rabbit-basket-page .detail-actions .button { max-width: 100%; text-align: center; }
+@media (max-width: 900px) {
+  .rabbit-basket-page .detail-actions { display: grid; }
+  .rabbit-basket-page .detail-actions .button { width: 100%; }
+}
+@media (max-width: 680px) {
+  .rabbit-basket-arrivals, .rabbit-basket-related, .rabbit-basket-gallery { grid-template-columns: 1fr; }
+}
