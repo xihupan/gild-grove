@@ -724,3 +724,20 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
   .new-arrivals-grid.with-3d-kits { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
   .new-arrivals-grid.with-3d-kits .catalog-body { padding: 20px; }
 }
+
+/* Yarn holders: complete product images and shared craft-accessory presentation. */
+.yarn-holder-arrivals { margin-bottom: 32px; }
+.yarn-holder-card .catalog-image { aspect-ratio: 4 / 3; }
+.yarn-holder-card .catalog-image img { aspect-ratio: 4 / 3; object-fit: contain; }
+.yarn-holder-card .catalog-tag { color: var(--orange-dark); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
+.yarn-holder-card .catalog-summary { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 20px; }
+.yarn-holder-page .product-main-image > a, .yarn-holder-gallery a { display: block; }
+.yarn-holder-related { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; }
+.yarn-holder-page .detail-actions .button { max-width: 100%; text-align: center; }
+@media (max-width:680px) {
+  .yarn-holder-page .detail-actions { display: grid; }
+  .yarn-holder-page .detail-actions .button { width: 100%; }
+}
+@media (max-width:360px) {
+  .yarn-holder-related { grid-template-columns: 1fr; }
+}
