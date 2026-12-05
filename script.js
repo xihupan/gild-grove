@@ -153,6 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Heart-Holding Otter Building Block Set'
   ]);
   const yarnHolderProducts = new Set(["Highland Cow Yarn Holder & Crochet Tool Organizer", "Sheep Yarn Holder & Crochet Tool Organizer", "Cat Yarn Holder & Crochet Tool Organizer"]);
+  const rabbitBasketProducts = new Set(["Double Bunny Basket Organizer", "Bunny Backpack Basket Holder"]);
   const updateContext = () => {
     if (!context) return;
     const isKeychain = interest?.value === keychainProduct && keychainOptions.length;
@@ -180,6 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
       context.textContent = 'Share your estimated quantity and destination, including the quantity of each design. Single-design minimum: 100 kits. Mix any of the six animal kits from 50 per design and 100 total. Product customization is not available.' + guidance;
     }
     else if (yarnHolderProducts.has(interest?.value)) context.textContent = 'Share your preferred animal designs, estimated quantities and destination. Ask us to confirm product specifications, supplied items, packing and ordering details for your selected yarn holder.';
+    else if (rabbitBasketProducts.has(interest?.value)) context.textContent = 'Share your chosen rabbit basket, estimated quantity and destination. Ask us to confirm material, supplied contents, packing and wholesale terms for this design.';
     else if (interest?.value === 'Multiple products') context.textContent = 'Please identify the products or designs you mean in your message.';
     else if (interest?.value) context.textContent = 'Include your preferred design, estimated quantity and destination in your message.';
     else context.textContent = contextDefault;
