@@ -100,6 +100,29 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
     s.window.listeners.popstate();assert.equal(s.interest.value,product);cases++;
   }
 
+  for (const animal of ['Highland Cow', 'Sheep', 'Cat']) {
+    const product = animal + ' Yarn Holder & Crochet Tool Organizer';
+    s = setup({query:'?product=' + encodeURIComponent(product) + '&variant=gold-b'});
+    assert.equal(s.interest.value, product);
+    assert.match(s.context.textContent, /supplied items, packing and ordering details/);
+    assert.doesNotMatch(s.context.textContent, /PLA|50 per design|100 kits|200 total|customization is not available/);
+    assert.ok(s.fields.every(field => field.disabled && field.value === ''));
+    await s.submitForm();
+    assert.equal(s.subject.value, 'Wholesale inquiry: ' + product);
+    assert.equal(s.calls[0][1].body.values.interest, product);
+    assert.deepEqual(Object.keys(s.calls[0][1].body.values).sort(), ['_subject', 'interest']);
+    assert.equal(s.events[0][2].product_name, product);
+    cases++;
+
+    s = setup({query:'?product=2027%20Graduation%20Keychain&variant=rose-gold-d'});
+    s.interest.value = product; s.interest.listeners.change();
+    s.window.listeners.popstate();
+    assert.equal(s.interest.value, product);
+    assert.ok(s.fields.every(field => field.disabled && field.value === ''));
+    assert.match(s.context.textContent, /your selected yarn holder/);
+    cases++;
+  }
+
   for (const label of ['Heart-Holding Otter', 'Rose Highland Cow', 'Coffee Crow']) {
     s=setup({query:'?product='+encodeURIComponent(label+' 3D Printed Assembly Kit')});
     assert.equal(s.interest.value,label+' Building Block Set');

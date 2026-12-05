@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.gildngrove.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.gildngrove.com/collections/home-gift-decor</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -101,5 +101,17 @@
   <url>
     <loc>https://www.gildngrove.com/products/yorkshire-terrier-3d-printed-kit</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.gildngrove.com/products/highland-cow-yarn-holder</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.gildngrove.com/products/sheep-yarn-holder</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.gildngrove.com/products/cat-yarn-holder</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>

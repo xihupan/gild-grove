@@ -187,3 +187,28 @@ not inferred. No prices or GA4/GTM identifiers are added.
 The tin page already matches its confirmed shared specifications and separate
 200 single-design / 50-per-design and 200-total mixed minimums, so it is not
 rewritten in this update. Prior implementation sections above are historical.
+
+
+## Animal yarn holders (2026-12-06)
+
+Three separate inquiry pages introduce the Highland Cow, Sheep and round-faced
+sitting Cat yarn holders. They are craft accessories, separate from the six PLA
+assembly kits. The homepage retains its existing arrivals and adds a three-card
+yarn-holder group; the full collection adds a Yarn Holders filter and three
+ItemList entries. Product query values match the full English page names.
+
+Actual material, dimensions, supplied accessories and commercial terms remain
+unconfirmed and are omitted. Styled images do not establish the packing list.
+No price, stock, review or Product-rich-result claim is added; WebPage and
+BreadcrumbList markup follow the existing inquiry-page convention.
+
+The approved execution brief selects the Y09 Highland Cow, Y02 Sheep and Y10
+round-faced Cat compositions. Only the Sheep receives three additional detail
+and use images. Similar long-bodied cats, drawer cows, watermarked size guides,
+original research files and internal pending-data notes are not release assets.
+Images are hosted locally under assets/products/yarn-holders/ with responsive
+400/800/1200 WebP and JPG variants, preserving their compositions.
+
+The existing Formspree endpoint, field names, legacy products, keychain variants
+and analytics setup are retained. Run node tests/inquiry-regression.cjs for
+stubbed inquiry checks; do not send a live inquiry during verification.
