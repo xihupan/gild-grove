@@ -763,3 +763,19 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
 @media (max-width: 680px) {
   .rabbit-basket-related, .rabbit-basket-gallery { grid-template-columns: 1fr; }
 }
+
+
+/* Batch 1: category access, full-size references and accessible button states. */
+.collection-shortcuts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.collection-shortcuts .button { width: auto; min-height: 44px; }
+.optimized-image-link { display: block; }
+.story-image-wrap picture { display: block; height: 100%; }
+.yarn-holder-collection .catalog-body .button + .button { margin-top: 12px; }
+.yarn-holder-collection .size-table-wrap { overflow-x: auto; }
+.button-outline:hover, .button-outline:focus-visible, .button-outline:active,
+.nav-cta:hover, .nav-cta:focus-visible, .nav-cta:active { background: var(--orange-dark); border-color: var(--orange-dark); color: var(--white); }
+.button-primary:focus-visible, .button-primary:active { background: #7e301b; color: var(--white); }
+.button:focus-visible, .nav-cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (max-width:680px) {
+  .collection-shortcuts .button { flex: 1 1 180px; }
+}
