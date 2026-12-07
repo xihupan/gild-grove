@@ -21,3 +21,6 @@ for task_optional_file in _headers _redirects; do
   fi
 done
 printf '%s\n' 'Static release prepared in dist.'
+
+# Isolated review branch only; never merge this QA commit.
+cp "$task_source_root/viewport-review.html" "$task_output/viewport-review.html"
