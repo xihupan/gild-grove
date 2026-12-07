@@ -259,3 +259,24 @@ Rabbit main images are not enlarged to 1200. Two 1200px yarn-holder JPEGs have
 been recompressed without changing dimensions or composition. Legacy horizontal
 card image URLs remain available for compatibility but are not used in HTML.
 No product dimensions, materials, MOQ rules, URLs or form behavior are changed.
+
+## Search discovery and procurement presentation (2026-12-07)
+
+The homepage keeps the approved eight arrivals and adds direct access to the
+existing PLA kit collection, the three-design animal yarn holder collection,
+and both rabbit basket detail pages. The yarn holder collection uses only
+confirmed presentation information; materials, fitting dimensions, supplied
+accessories and order conditions remain per inquiry. No rabbit collection or
+additional same-topic landing pages are introduced.
+
+The tin and 2027 keychain pages retain their titles and H1s. Their descriptions
+highlight confirmed selection and ordering facts, and accessible two-column
+specification tables preserve all existing values and keychain dynamic fields.
+The keychain specification accordion opens by default. Missing product facts,
+private pricing, mixed-order rules and theme distinctions remain unchanged.
+
+Responsive image variants from the reviewed optimization branch are reused for
+the cat figurines and pumpkin size guides. Original images and viewing links
+remain available. Shared button states and table layouts support keyboard and
+mobile use. Production verification and indexability are retained; preview QA
+pages, preview noindex markup and internal evidence are not release assets.
