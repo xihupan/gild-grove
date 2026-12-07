@@ -280,3 +280,9 @@ the cat figurines and pumpkin size guides. Original images and viewing links
 remain available. Shared button states and table layouts support keyboard and
 mobile use. Production verification and indexability are retained; preview QA
 pages, preview noindex markup and internal evidence are not release assets.
+
+Cloudflare Pages uses `sh tools/build-static.sh` and the `dist` output directory.
+The allowlist copies only public root pages, shared assets, products, collections
+and optional routing/header files. README, tests, repository data, internal notes
+and QA pages stay out of the release. Run the same command locally to inspect
+the exact static payload; no package installation or framework build is needed.
