@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Isolated color sorting responsive review</title>
+<style>body{margin:20px;font:16px system-ui;background:#eee;color:#222}h1{font-size:22px}label{margin-right:16px}button,select{padding:10px;margin:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:12px}#stage{overflow:auto;max-width:100%;background:white;margin-top:14px}iframe{display:block;border:0;height:900px;background:white}</style></head>
+<body><h1>Isolated responsive review</h1><p>This review page is excluded from the production change. No forms are submitted.</p>
+<label>Page <select id="target"><option value="/products/color-sorting-stacking-game">Product</option><option value="/collections/home-gift-decor">Collection</option><option value="/?product=Color%20Sorting%20Stacking%20Game#contact">Home inquiry</option></select></label>
+<label>Width <select id="width"><option>360</option><option>390</option><option>768</option><option selected>1440</option></select></label>
+<button id="load">Load page</button><button id="inspect">Inspect current</button><button id="run">Run 12 layout checks</button><button id="images">Load and inspect all product images</button>
+<pre id="report" aria-live="polite">Ready</pre><div id="stage"><iframe id="viewport" title="Website viewport" style="width:1440px" src="/products/color-sorting-stacking-game"></iframe></div>
+<script>
+const frame=document.querySelector('#viewport'),report=document.querySelector('#report'),target=document.querySelector('#target'),width=document.querySelector('#width');
+const settle=()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+async function ready(){await frame.contentDocument.fonts.ready;await settle();}
+async function navigate(path,w){frame.style.width=w+'px';await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('frame load timeout')),20000);frame.onload=()=>{clearTimeout(timer);resolve()};frame.src=path});await ready();}
+function inspect(){
+const doc=frame.contentDocument,win=frame.contentWindow,imgs=[...doc.images];
+return {path:win.location.pathname,query:win.location.search,width:win.innerWidth,contentWidth:doc.documentElement.clientWidth,scrollWidth:doc.documentElement.scrollWidth,overflow:doc.documentElement.scrollWidth>doc.documentElement.clientWidth+1,h1:[...doc.querySelectorAll('h1')].map(e=>e.textContent),canonical:doc.querySelector('link[rel=canonical]')?.href,loadedImages:imgs.filter(i=>i.complete&&i.naturalWidth>0).length,brokenLoadedImages:imgs.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),visibleCards:[...doc.querySelectorAll('[data-product-id]')].filter(e=>!e.hidden).map(e=>e.dataset.productId),interest:doc.querySelector('#interest')?.value,mainImage:doc.querySelector('.product-main-image img')?.currentSrc,selectedMainImageWidth:doc.querySelector('.product-main-image img')?.naturalWidth,mainImageFit:doc.querySelector('.product-main-image img')?win.getComputedStyle(doc.querySelector('.product-main-image img')).objectFit:null};
+}
+document.querySelector('#load').onclick=async()=>{await navigate(target.value,+width.value);report.textContent=JSON.stringify(inspect(),null,2)};
+document.querySelector('#inspect').onclick=async()=>{await ready();report.textContent=JSON.stringify(inspect(),null,2)};
+document.querySelector('#run').onclick=async()=>{
+report.textContent='Running';const rows=[];
+try{for(const route of ['/products/color-sorting-stacking-game','/collections/home-gift-decor','/?product=Color%20Sorting%20Stacking%20Game#contact']){for(const w of [360,390,768,1440]){await navigate(route,w);rows.push(inspect());report.textContent=JSON.stringify({running:true,completed:rows.length,rows},null,2)}}report.textContent=JSON.stringify({completed:true,checks:rows.length,rows},null,2)}catch(error){report.textContent=JSON.stringify({error:String(error),rows},null,2)}};
+document.querySelector('#images').onclick=async()=>{
+await navigate('/products/color-sorting-stacking-game',+width.value);
+const doc=frame.contentDocument,rows=[];
+for(const image of doc.images){image.scrollIntoView({block:'center'});await settle();try{await image.decode()}catch(error){}rows.push({src:image.currentSrc,loaded:image.complete&&image.naturalWidth>0,width:image.naturalWidth,fit:frame.contentWindow.getComputedStyle(image).objectFit})}
+report.textContent=JSON.stringify({productImageCheck:true,viewport:frame.contentWindow.innerWidth,images:rows},null,2);
+};
+</script></body></html>
