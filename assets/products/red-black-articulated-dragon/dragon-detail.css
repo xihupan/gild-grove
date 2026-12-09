@@ -1,0 +1,19 @@
+.dragon-detail-page .dragon-media { grid-area: media; min-width: 0; }
+.dragon-detail-page .dragon-media .product-main-image { border: 1px solid var(--line); }
+.dragon-detail-page .dragon-media .product-main-image a { display: block; }
+.dragon-detail-page .dragon-media figcaption { padding: 14px 18px; line-height: 1.6; }
+.dragon-detail-page .dragon-thumbnails { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 10px; }
+.dragon-detail-page .dragon-thumbnail { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--white); color: var(--ink); text-align: center; text-decoration: none; min-width: 0; }
+.dragon-detail-page .dragon-thumbnail img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.dragon-detail-page .dragon-thumbnail span { padding: 8px 5px; font-size: 12px; line-height: 1.4; }
+.dragon-detail-page .dragon-thumbnail[aria-current="true"] { border-color: var(--orange-dark); box-shadow: inset 0 0 0 1px var(--orange-dark); }
+.dragon-detail-page .dragon-thumbnail:focus-visible { outline: 3px solid var(--orange-dark); outline-offset: 3px; }
+.dragon-detail-page .dragon-detail-note { max-width: 780px; margin-top: 28px; }
+.dragon-detail-page .detail-footer .eyebrow { color: var(--orange-dark); }
+.dragon-detail-page .inquiry-form input[readonly] { background: var(--white); color: var(--muted); }
+.dragon-detail-page .contact-copy a { overflow-wrap: anywhere; }
+.dragon-detail-page #wholesale-inquiry { scroll-margin-top: 100px; }
+@media (max-width: 760px) {
+  .dragon-detail-page .dragon-thumbnails { gap: 8px; }
+  .dragon-detail-page .dragon-thumbnail span { font-size: 11px; }
+}
