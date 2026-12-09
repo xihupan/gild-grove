@@ -286,3 +286,20 @@ The allowlist copies only public root pages, shared assets, products, collection
 and optional routing/header files. README, tests, repository data, internal notes
 and QA pages stay out of the release. Run the same command locally to inspect
 the exact static payload; no package installation or framework build is needed.
+
+
+## Articulated dragon in Collection (2026-12-09)
+
+The Red & Black Articulated Dragon is listed only in the existing home and gift
+decor Collection, under All and Tabletop Decor, with its own product page.
+The approved three photo cutouts are served as 640/1200px WebP with 1200px JPEG
+fallbacks. A page-local gallery and enquiry form reuse the current Formspree
+endpoint; email fallback carries the product name, canonical URL and colour.
+The new form is independent of the homepage form and shared enquiry script.
+
+Only size (14 × 12 × 9 cm), approximate product weight (30 g per piece), visible
+colour and model features are published. Material, size axes, supplied contents,
+age, packing and commercial terms remain unconfirmed. This model is not added
+to the six PLA assembly kits or their ordering rules. Its metadata uses WebPage,
+ImageObject and BreadcrumbList without price, stock, Offer or review claims.
+The homepage, shared CSS and shared JS remain byte-identical to the baseline.
