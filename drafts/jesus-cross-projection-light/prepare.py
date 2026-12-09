@@ -25,7 +25,7 @@ def picture(entries, eager=False):
     return (f'<picture><source type="image/webp" srcset="{webp}" sizes="{sizes}">'
             f'<img src="{ASSET_URL}{largest["jpg"]}" srcset="{jpg}" sizes="{sizes}" '
             f'width="{largest["width"]}" height="{largest["height"]}" '
-            'alt="Black Jesus cross projection light, front view with the light off" '
+            'alt="Black cross projection light illuminated with a Jesus-shaped wall shadow" '
             f'decoding="async" {loading} style="object-fit:contain"></picture>')
 
 
@@ -33,7 +33,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--main-photo', type=Path, required=True)
     parser.add_argument('--confirm-matching-black-product', action='store_true', required=True,
-                        help='Use only after verifying this is the actual supplied black product, unlit and complete.')
+                        help='Use only after verifying this is the actual supplied black product and the user-approved projection photograph.')
     parser.add_argument('--output-dir', type=Path, required=True,
                         help='Fresh review directory outside this repository; production source is never modified.')
     args = parser.parse_args()
