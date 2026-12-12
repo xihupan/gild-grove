@@ -311,6 +311,20 @@ new supplied square photo. Style B, Smiling Cat and Owl have separate product
 pages. The old sitting-cat and sheep designs remain unchanged. The full
 Collection has 24 series; Animal Yarn Holders compares six distinct designs.
 
+### Confirmed procurement details — 2026-12-12
+
+All six animal yarn holders are 3D printed PLA and include the holder only,
+without yarn or tools. Single-design MOQ is 50 units; mixed orders require
+20 per design and 60 total. Dispatch lead time is 5 business days after payment.
+The graduation keychain main tag measures 6 × 3 cm; its approximate 14.6 g weight
+includes an individual OPP bag. Single-option MOQ is 200 pieces; mixed orders
+require 20 per color-and-design option and 200 total. Dispatch lead time is
+7 business days after payment. Both dispatch periods exclude transit time.
+Existing product positions, image order, titles, inquiry values and variants are
+preserved. Dimensions/weights/packing for yarn holders and sample arrangements
+remain available on request. Keep these rules separate from animal kit and tin
+MOQ rules. Run `node tests/inquiry-regression.cjs` before publishing.
+
 Only these four owner-confirmed styles publish PLA, 3D printing and holder-only
 contents (yarn and tools excluded). No dimensions, MOQ, price or timing are
 inferred. The supplied Style B image stays at 530px and retains its scene inset.
