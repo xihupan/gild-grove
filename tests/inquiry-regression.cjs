@@ -104,8 +104,11 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
     const product = animal + ' Yarn Holder & Crochet Tool Organizer';
     s = setup({query:'?product=' + encodeURIComponent(product) + '&variant=gold-b'});
     assert.equal(s.interest.value, product);
-    assert.match(s.context.textContent, /supplied items, packing and ordering details/);
-    assert.doesNotMatch(s.context.textContent, /PLA|50 per design|100 kits|200 total|customization is not available/);
+    assert.match(s.context.textContent, /3D printed PLA; yarn and tools are not included/);
+    assert.match(s.context.textContent, /Single-design MOQ: 50 units/);
+    assert.match(s.context.textContent, /20 per design and 60 total/);
+    assert.match(s.context.textContent, /5 business days after payment/);
+    assert.doesNotMatch(s.context.textContent, /50 per design|100 kits|200 total|customization is not available/);
     assert.ok(s.fields.every(field => field.disabled && field.value === ''));
     await s.submitForm();
     assert.equal(s.subject.value, 'Wholesale inquiry: ' + product);
@@ -119,7 +122,7 @@ function setup({query='',analytics='present',fetchImpl=async()=>({ok:true}),vali
     s.window.listeners.popstate();
     assert.equal(s.interest.value, product);
     assert.ok(s.fields.every(field => field.disabled && field.value === ''));
-    assert.match(s.context.textContent, /your selected yarn holder/);
+    assert.match(s.context.textContent, /20 per design and 60 total/);
     cases++;
   }
 

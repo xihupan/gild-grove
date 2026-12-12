@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (inquirySummary) inquirySummary.textContent = variant ? `${variant.label}. Disc: ${variant.disc}. Year charm: 2027.` : 'Please confirm color & design. You can send an inquiry without choosing an option.';
     }
     if (selectionNotice) { context.textContent = selectionNotice; return; }
-    if (isKeychain) { context.textContent = 'Choose a color and design if known. Share your estimated quantity and destination; dimensions and packing details are available on request.'; return; }
+    if (isKeychain) { context.textContent = 'Choose a color and design if known. MOQ: 200 pieces; mixed orders require 20 per color-and-design option and 200 total. Main tag: 6 x 3 cm; approx. 14.6 g including an OPP bag. Dispatch: 7 business days after payment; transit time is additional.'; return; }
     if (interest?.value === 'Miniature Figurine Sets in Tins') context.textContent = 'For tin sets, mention Design 01, 02, or 03, the quantity of each design and destination. Single-design minimum: 200 units. Mixed designs: at least 50 per design and 200 total. Product customization is not available.';
     else if (animalKitProducts.has(interest?.value)) {
       const guidance = interest.value === 'Yorkshire Terrier 3D Printed Assembly Kit'
@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ? ' Coffee Crow assembly instructions are not supplied.' : '';
       context.textContent = 'Share your estimated quantity and destination, including the quantity of each design. Single-design minimum: 100 kits. Mix any of the six animal kits from 50 per design and 100 total. Product customization is not available.' + guidance;
     }
-    else if (yarnHolderProducts.has(interest?.value)) context.textContent = 'Share your preferred animal designs, estimated quantities and destination. Ask us to confirm product specifications, supplied items, packing and ordering details for your selected yarn holder.';
+    else if (yarnHolderProducts.has(interest?.value)) context.textContent = 'All six animal yarn holders are 3D printed PLA; yarn and tools are not included. Single-design MOQ: 50 units. Mixed designs: at least 20 per design and 60 total. Dispatch: 5 business days after payment; transit time is additional. Share quantities and destination; ask for dimensions, packing and samples.';
     else if (rabbitBasketProducts.has(interest?.value)) context.textContent = 'Share your chosen rabbit basket, estimated quantity and destination. Ask us to confirm material, supplied contents, packing and wholesale terms for this design.';
     else if (interest?.value === 'Multiple products') context.textContent = 'Please identify the products or designs you mean in your message.';
     else if (interest?.value) context.textContent = 'Include your preferred design, estimated quantity and destination in your message.';
