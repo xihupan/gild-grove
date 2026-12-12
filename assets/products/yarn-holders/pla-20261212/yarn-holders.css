@@ -1,0 +1,15 @@
+/* Loaded only by Collection and the four confirmed PLA product pages. */
+.pla-yarn-page .product-main-image { width: 100%; max-width: 720px; }
+.pla-yarn-page .product-main-image[data-native-width="530"] { max-width: 530px; }
+.pla-yarn-page .yarn-confirmed-specs { margin: 0 0 20px; }
+.pla-yarn-page .yarn-confirmed-specs dd { overflow-wrap: anywhere; }
+.yarn-contents-note { color: var(--ink); font-size: 14px; line-height: 1.6; }
+.pla-yarn-card .yarn-contents-note { margin: 0 0 20px; }
+.pla-yarn-page .yarn-inquiry-section { scroll-margin-top: 110px; }
+.pla-yarn-page .inquiry-form input[readonly] { background: var(--paper); }
+.pla-yarn-page .contact-grid > *, .pla-yarn-card .catalog-body { min-width: 0; }
+.pla-yarn-page .form-note a { overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  .pla-yarn-page .yarn-confirmed-specs { grid-template-columns: 1fr; }
+  .pla-yarn-page .yarn-inquiry-section { scroll-margin-top: 90px; }
+}

@@ -303,3 +303,25 @@ age, packing and commercial terms remain unconfirmed. This model is not added
 to the six PLA assembly kits or their ordering rules. Its metadata uses WebPage,
 ImageObject and BreadcrumbList without price, stock, Offer or review claims.
 The homepage, shared CSS and shared JS remain byte-identical to the baseline.
+
+## Confirmed PLA yarn holders in Collection (2026-12-12)
+
+The existing Highland Cow Yarn Holder URL now identifies Style A and uses the
+new supplied square photo. Style B, Smiling Cat and Owl have separate product
+pages. The old sitting-cat and sheep designs remain unchanged. The full
+Collection has 24 series; Animal Yarn Holders compares six distinct designs.
+
+Only these four owner-confirmed styles publish PLA, 3D printing and holder-only
+contents (yarn and tools excluded). No dimensions, MOQ, price or timing are
+inferred. The supplied Style B image stays at 530px and retains its scene inset.
+All twelve processed photos are reused without redrawing or upscaling.
+
+Each of the four product pages has a product-specific inquiry form using the
+existing Formspree endpoint and product email fallback. A separate scoped
+script and stylesheet keep index.html, styles.css, script.js, the homepage
+form and all previous image assets byte-identical. Legacy inquiry values and
+URLs remain usable. No live inquiry was sent during verification.
+
+Run `node tests/yarn-inquiry-regression.cjs` for the isolated forms, alongside
+`node tests/inquiry-regression.cjs` for existing inquiry behavior. The static
+release allowlist excludes tests and README as before.
