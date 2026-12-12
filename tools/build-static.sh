@@ -21,3 +21,5 @@ for task_optional_file in _headers _redirects; do
   fi
 done
 printf '%s\n' 'Static release prepared in dist.'
+
+cp "$task_source_root/qa-responsive.html" "$task_output/qa-responsive.html"
