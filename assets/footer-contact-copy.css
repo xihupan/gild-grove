@@ -1,0 +1,84 @@
+.site-footer .footer-contact .footer-contact-copy-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  min-width: 0;
+}
+
+.site-footer .footer-contact .footer-contact-copy-row > .footer-contact-item {
+  min-width: 0;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.site-footer .footer-contact .footer-contact-copy-row.is-copy-ready > .footer-contact-item {
+  max-width: calc(100% - 50px);
+}
+
+.site-footer .footer-contact .footer-copy-button {
+  display: inline-flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: #d9c8b8;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.site-footer .footer-contact .footer-copy-button:hover,
+.site-footer .footer-contact .footer-copy-button:focus-visible {
+  color: #f1a971;
+}
+
+.site-footer .footer-contact .footer-copy-button:focus-visible {
+  outline: 3px solid #d97745;
+  outline-offset: 2px;
+}
+
+.site-footer .footer-contact .footer-copy-button svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.site-footer .footer-contact .footer-copy-button[hidden],
+.site-footer .footer-contact .footer-copy-button [hidden],
+.site-footer .footer-contact .footer-copy-manual[hidden] {
+  display: none;
+}
+
+.site-footer .footer-contact .footer-copy-status:not(.sr-only) {
+  flex: 0 0 100%;
+  margin-top: 4px;
+  color: #f3e4d4;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.site-footer .footer-contact .footer-copy-manual {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 4px 0 6px;
+  padding: 6px 8px;
+  border: 1px solid #8f7b6c;
+  border-radius: 3px;
+  background: transparent;
+  color: #f3e4d4;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-user-select: text;
+  user-select: text;
+}
