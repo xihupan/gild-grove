@@ -1,4 +1,4 @@
-.site-footer .footer-contact .footer-contact-copy-row {
+.contact-copy-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -6,17 +6,17 @@
   min-width: 0;
 }
 
-.site-footer .footer-contact .footer-contact-copy-row > .footer-contact-item {
+.contact-copy-row > .contact-copy-link {
   min-width: 0;
   -webkit-user-select: text;
   user-select: text;
 }
 
-.site-footer .footer-contact .footer-contact-copy-row.is-copy-ready > .footer-contact-item {
+.contact-copy-row.is-copy-ready > .contact-copy-link {
   max-width: calc(100% - 50px);
 }
 
-.site-footer .footer-contact .footer-copy-button {
+.contact-copy-button {
   display: inline-flex;
   flex: 0 0 44px;
   align-items: center;
@@ -28,35 +28,32 @@
   border-radius: 4px;
   background: transparent;
   color: #d9c8b8;
-  font: inherit;
-  font-size: 11px;
-  line-height: 1;
   cursor: pointer;
 }
 
-.site-footer .footer-contact .footer-copy-button:hover,
-.site-footer .footer-contact .footer-copy-button:focus-visible {
+.contact-copy-button:hover,
+.contact-copy-button:focus-visible {
   color: #f1a971;
 }
 
-.site-footer .footer-contact .footer-copy-button:focus-visible {
+.contact-copy-button:focus-visible {
   outline: 3px solid #d97745;
   outline-offset: 2px;
 }
 
-.site-footer .footer-contact .footer-copy-button svg {
+.contact-copy-button svg {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
 }
 
-.site-footer .footer-contact .footer-copy-button[hidden],
-.site-footer .footer-contact .footer-copy-button [hidden],
-.site-footer .footer-contact .footer-copy-manual[hidden] {
+.contact-copy-button[hidden],
+.contact-copy-button [hidden],
+.contact-copy-manual[hidden] {
   display: none;
 }
 
-.site-footer .footer-contact .footer-copy-status:not(.sr-only) {
+.contact-copy-status:not(.sr-only) {
   flex: 0 0 100%;
   margin-top: 4px;
   color: #f3e4d4;
@@ -65,7 +62,7 @@
   overflow-wrap: anywhere;
 }
 
-.site-footer .footer-contact .footer-copy-manual {
+.contact-copy-manual {
   flex: 0 0 100%;
   width: 100%;
   min-width: 0;
@@ -81,4 +78,29 @@
   line-height: 1.4;
   -webkit-user-select: text;
   user-select: text;
+}
+
+.contact-channels .contact-copy-link {
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contact-channels .contact-copy-button {
+  margin-inline-start: auto;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.contact-channels .contact-copy-button:hover,
+.contact-channels .contact-copy-button:focus-visible {
+  color: var(--orange-dark);
+}
+
+.contact-channels .contact-copy-status:not(.sr-only),
+.contact-channels .contact-copy-manual {
+  color: var(--ink);
 }

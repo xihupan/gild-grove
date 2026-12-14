@@ -1,15 +1,21 @@
 (() => {
   'use strict';
 
-  document.querySelectorAll('.site-footer .footer-contact .footer-copy-button').forEach((button) => {
-    const row = button.closest('.footer-contact-copy-row');
-    const status = row.querySelector('.footer-copy-status');
-    const icon = button.querySelector('svg');
-    const confirmation = button.querySelector('.footer-copy-confirmation');
-    const manual = row.querySelector('.footer-copy-manual');
+  document.querySelectorAll('.contact-copy-row').forEach((row) => {
+    const link = row.querySelector('.contact-copy-link');
+    const digits = new URL(link.href).pathname.slice(1);
+    if (!/^[1-9]\d{6,14}$/.test(digits)) return;
+
+    const number = `+${digits}`;
+    const button = row.querySelector('.contact-copy-button');
+    const status = row.querySelector('.contact-copy-status');
+    const icon = button.querySelector('.contact-copy-icon');
+    const confirmation = button.querySelector('.contact-copy-confirmation');
+    const manual = row.querySelector('.contact-copy-manual');
     let resetTimer;
     let pending = false;
 
+    manual.value = number;
     row.classList.add('is-copy-ready');
     button.hidden = false;
 
@@ -22,7 +28,7 @@
       button.setAttribute('aria-busy', 'true');
       window.clearTimeout(resetTimer);
       icon.removeAttribute('hidden');
-      confirmation.hidden = true;
+      confirmation.setAttribute('hidden', '');
       status.textContent = '';
       status.classList.add('sr-only');
       manual.hidden = true;
@@ -31,13 +37,13 @@
         if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
           throw new Error('Clipboard unavailable');
         }
-        await navigator.clipboard.writeText(button.dataset.copyValue);
+        await navigator.clipboard.writeText(number);
         icon.setAttribute('hidden', '');
-        confirmation.hidden = false;
-        status.textContent = 'Copied!';
+        confirmation.removeAttribute('hidden');
+        status.textContent = 'Number copied';
         resetTimer = window.setTimeout(() => {
           icon.removeAttribute('hidden');
-          confirmation.hidden = true;
+          confirmation.setAttribute('hidden', '');
           status.textContent = '';
         }, 2000);
       } catch {
