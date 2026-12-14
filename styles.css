@@ -793,3 +793,129 @@ h1, h2, h3, p, a { overflow-wrap: break-word; }
   .procurement-table th, .procurement-table td { padding: 12px 8px; }
   .procurement-table th:first-child { width: 38%; }
 }
+
+/* The homepage inquiry layout leaves the product-page contact sections alone. */
+.home-inquiry .contact-grid {
+  width: min(1240px, calc(100% - 48px));
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(32px, 4vw, 64px);
+}
+.home-inquiry .contact-intro { padding-block-start: 24px; }
+.home-inquiry .contact-intro h2 {
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -.02em;
+}
+.home-inquiry .contact-intro > p { max-width: 410px; font-size: 18px; }
+.home-inquiry .contact-channels {
+  max-width: 432px;
+  margin: 34px 0 0;
+  border: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+.home-inquiry .contact-channel { padding: 13px 0; }
+.home-inquiry .contact-channel dt { margin: 0 0 2px; font-size: 14px; }
+.home-inquiry .contact-number {
+  margin-inline-end: auto;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.home-inquiry .contact-channels .contact-chat-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--orange-dark);
+  border-radius: 6px;
+  color: var(--orange-dark);
+  font-size: 14px;
+  text-decoration: none;
+}
+.home-inquiry .contact-chat-link:hover {
+  background: var(--paper);
+  text-decoration: underline;
+}
+.home-inquiry .contact-channels .contact-copy-button {
+  flex-shrink: 0;
+  margin-inline-start: 0;
+  border-radius: 6px;
+}
+.home-inquiry .inquiry-form { min-width: 0; border-radius: 14px; }
+.home-inquiry .inquiry-identity {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 20px;
+}
+.home-inquiry .required-note { margin: -8px 0 0; text-align: right; }
+.home-inquiry .inquiry-form label { margin: 16px 0 6px; font-size: 15px; }
+.home-inquiry .inquiry-form .inquiry-optional { color: var(--muted); font-weight: 400; }
+.home-inquiry .inquiry-form :is(input, select, textarea) {
+  border-color: #a28e80;
+  border-radius: 6px;
+}
+.home-inquiry .inquiry-form :is(input, select, textarea):focus { border-color: var(--orange); }
+.home-inquiry .inquiry-form :is(input, textarea)::placeholder { color: var(--muted); opacity: 1; }
+.home-inquiry .inquiry-form textarea {
+  display: block;
+  min-height: 108px;
+  line-height: 1.4;
+}
+.home-inquiry #product-context { margin: 7px 0 0; }
+.home-inquiry #product-context:empty,
+.home-inquiry .form-status:empty { min-height: 0; margin: 0; }
+.home-inquiry .form-extras {
+  margin: 18px 0 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.home-inquiry .form-extras[open] { padding-bottom: 14px; }
+.home-inquiry .form-extras summary {
+  position: relative;
+  padding: 11px 28px 11px 0;
+  color: var(--ink);
+  font-size: 15px;
+  list-style: none;
+}
+.home-inquiry .form-extras summary::-webkit-details-marker { display: none; }
+.home-inquiry .form-extras summary::after {
+  content: "";
+  position: absolute;
+  top: 17px;
+  right: 10px;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.home-inquiry .form-extras[open] summary::after { transform: translateY(4px) rotate(225deg); }
+.home-inquiry .form-submit {
+  min-height: 50px;
+  margin-top: 18px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+@media (max-width: 920px) {
+  .home-inquiry .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-inquiry .contact-intro { padding-block-start: 0; }
+}
+@media (max-width: 680px) {
+  .home-inquiry.section-pad { padding: 36px 0 24px; }
+  .home-inquiry .contact-grid { width: calc(100% - 40px); gap: 22px; }
+  .home-inquiry .contact-intro h2 { margin-bottom: 14px; }
+  .home-inquiry .contact-intro > p { font-size: 16px; line-height: 1.45; }
+  .home-inquiry .contact-channels { margin-top: 20px; }
+  .home-inquiry .contact-channel .contact-email,
+  .home-inquiry .contact-number { font-size: 15px; }
+  .home-inquiry .contact-channels .contact-chat-link { font-size: 13px; }
+  .home-inquiry .inquiry-identity { grid-template-columns: minmax(0, 1fr); }
+  .home-inquiry .inquiry-form { padding: 20px 17px; }
+  .home-inquiry .required-note { margin-top: 0; }
+}
+@media (max-width: 360px) {
+  .home-inquiry .contact-number { flex-basis: 100%; margin-block-end: 4px; }
+}
