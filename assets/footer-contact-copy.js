@@ -2,11 +2,18 @@
   'use strict';
 
   document.querySelectorAll('.contact-copy-row').forEach((row) => {
-    const link = row.querySelector('.contact-copy-link');
-    const digits = new URL(link.href).pathname.slice(1);
-    if (!/^[1-9]\d{6,14}$/.test(digits)) return;
+    const wechatId = row.querySelector('[data-copy-wechat-id]');
+    let value;
+    if (wechatId) {
+      value = wechatId.textContent.trim();
+      if (!value) return;
+    } else {
+      const link = row.querySelector('.contact-copy-link');
+      const digits = new URL(link.href).pathname.slice(1);
+      if (!/^[1-9]\d{6,14}$/.test(digits)) return;
+      value = `+${digits}`;
+    }
 
-    const number = `+${digits}`;
     const button = row.querySelector('.contact-copy-button');
     const status = row.querySelector('.contact-copy-status');
     const icon = button.querySelector('.contact-copy-icon');
@@ -15,7 +22,7 @@
     let resetTimer;
     let pending = false;
 
-    manual.value = number;
+    manual.value = value;
     row.classList.add('is-copy-ready');
     button.hidden = false;
 
@@ -37,10 +44,10 @@
         if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
           throw new Error('Clipboard unavailable');
         }
-        await navigator.clipboard.writeText(number);
+        await navigator.clipboard.writeText(value);
         icon.setAttribute('hidden', '');
         confirmation.removeAttribute('hidden');
-        status.textContent = 'Number copied';
+        status.textContent = wechatId ? 'WeChat ID copied' : 'Number copied';
         resetTimer = window.setTimeout(() => {
           icon.removeAttribute('hidden');
           confirmation.setAttribute('hidden', '');
