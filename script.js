@@ -144,7 +144,6 @@ document.addEventListener('DOMContentLoaded', () => {
     try { history.replaceState({...history.state, gildInquirySelection: interest.value, gildInquiryVariant: inquiryPicker?.value || ''}, ''); }
     catch (_) { /* The form still works when history state is unavailable. */ }
   };
-  const contextDefault = 'Choose a product or describe what you are looking for in your message.';
   const animalKitProducts = new Set([
     'Sunflower Highland Cow 3D Printed Assembly Kit',
     'Scottish Highland Cow Bagpiper 3D Printed Assembly Kit',
@@ -184,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (rabbitBasketProducts.has(interest?.value)) context.textContent = 'Share your chosen rabbit basket, estimated quantity and destination. Ask us to confirm material, supplied contents, packing and wholesale terms for this design.';
     else if (interest?.value === 'Multiple products') context.textContent = 'Please identify the products or designs you mean in your message.';
     else if (interest?.value) context.textContent = 'Include your preferred design, estimated quantity and destination in your message.';
-    else context.textContent = contextDefault;
+    else context.textContent = '';
   };
   const options = interest ? new Set(Array.from(interest.options, option => option.value)) : new Set();
   if (interest) {
