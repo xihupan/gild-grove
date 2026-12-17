@@ -17,32 +17,65 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // Keep the static product order available when JavaScript is disabled.
   const filter = document.querySelector('[data-collection-filter]');
   if (filter) {
-    const cards = Array.from(document.querySelectorAll('[data-product-id]'));
+    const grid = document.getElementById('catalog-grid');
+    const cards = Array.from(grid.querySelectorAll('[data-product-id]'));
+    const controls = Array.from(filter.querySelectorAll('[data-filter]'));
     const count = document.querySelector('[data-catalog-count]');
     const empty = document.querySelector('[data-catalog-empty]');
-    const applyFilter = category => {
-      cards.forEach(card => {
+    const latest = cards.filter(card => card.dataset.latestRank)
+      .sort((a,b) => Number(a.dataset.latestRank) - Number(b.dataset.latestRank));
+    const reset = document.querySelector('[data-show-all]');
+    // Without JS the hash points at the bird card. When filtering, land on the controls.
+    if (latest.length) {
+      grid.querySelector('#latest')?.removeAttribute('id');
+      filter.id = 'latest';
+    }
+    function applyFilter(category) {
+      const isNew = category === 'new-arrivals';
+      const order = isNew ? latest.concat(cards.filter(card => !latest.includes(card))) : cards;
+      if (grid.dataset.active === 'new-arrivals' || isNew) grid.append(...order);
+      grid.dataset.active = category;
+      for (const card of cards) {
         card.hidden = category !== 'all' && !card.dataset.categories.split(' ').includes(category);
-      });
-      filter.querySelectorAll('[data-filter]').forEach(button => {
+      }
+      for (const button of controls) {
         button.setAttribute('aria-pressed', String(button.dataset.filter === category));
-      });
+      }
       const visible = cards.filter(card => !card.hidden).length;
-      count.textContent = `${visible} product series`;
+      count.textContent = visible + ' product series';
       empty.hidden = visible > 0;
-    };
+    }
+    function select(category) {
+      const u = new URL(location.href);
+      if (category === 'new-arrivals') u.hash = 'latest';
+      else if (u.hash === '#latest') u.hash = '';
+      if (grid.dataset.active !== category) {
+        history.pushState({...history.state, catalogFilter: category}, '', u);
+      }
+      applyFilter(category);
+    }
+    function restore() {
+      let category = location.hash === '#latest' ? 'new-arrivals' : history.state?.catalogFilter;
+      if (category === 'new-arrivals' && location.hash !== '#latest') category = 'all';
+      if (!controls.some(button => button.dataset.filter === category)) category = 'all';
+      applyFilter(category);
+    }
     filter.addEventListener('click', event => {
       const button = event.target.closest('[data-filter]');
-      if (button) applyFilter(button.dataset.filter);
+      if (button) select(button.dataset.filter);
     });
-    document.querySelector('[data-show-all]').addEventListener('click', () => {
-      applyFilter('all');
-      filter.querySelector('[data-filter="all"]').focus();
+    reset.addEventListener('click', () => {
+      select('all');
+      controls[0].focus();
     });
-    applyFilter('all');
     filter.hidden = false;
+    restore();
+    window.addEventListener('popstate', restore);
+    window.addEventListener('hashchange', restore);
+    window.addEventListener('pageshow', event => { if (event.persisted) restore(); });
   }
 
   const menuButton = document.querySelector('.menu-toggle');
@@ -134,6 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const interest = document.querySelector('#interest');
   const context = document.querySelector('#product-context');
+  const bird = window.GildBirdInquiry;
   const inquiryPicker = document.querySelector('#keychain-variant');
   const inquiryOptions = document.querySelector('#keychain-inquiry-options');
   const variantFields = document.querySelectorAll('[data-keychain-field]');
@@ -169,7 +203,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const inquirySummary = document.querySelector('#keychain-inquiry-summary');
       if (inquirySummary) inquirySummary.textContent = variant ? `${variant.label}. Disc: ${variant.disc}. Year charm: 2027.` : 'Please confirm color & design. You can send an inquiry without choosing an option.';
     }
+    bird?.sync(interest?.value);
     if (selectionNotice) { context.textContent = selectionNotice; return; }
+    if (bird && interest.value === bird.name) {
+      context.textContent = 'Choose your designs below or describe them in your message. Quantities are optional.';
+      return;
+    }
     if (isKeychain) { context.textContent = 'Choose a color and design if known. MOQ: 200 pieces; mixed orders require 20 per color-and-design option and 200 total. Main tag: 6 x 3 cm; approx. 14.6 g including an OPP bag. Dispatch: 7 business days after payment; transit time is additional.'; return; }
     if (interest?.value === 'Miniature Figurine Sets in Tins') context.textContent = 'For tin sets, mention Design 01, 02, or 03, the quantity of each design and destination. Single-design minimum: 200 units. Mixed designs: at least 50 per design and 200 total. Product customization is not available.';
     else if (animalKitProducts.has(interest?.value)) {
@@ -205,6 +244,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const mapped = Object.hasOwn(aliases, requested) ? aliases[requested] : requested;
       const useSaved = saved !== null && options.has(saved);
       interest.value = useSaved ? saved : (options.has(mapped) ? mapped : '');
+      if (bird && interest.value === bird.name) bird.restore(query, useSaved);
       selectionNotice = !useSaved && requested && !options.has(mapped) ? 'That product was not recognized. Please choose a product or describe your request.' : '';
       if (inquiryPicker) {
         const candidate = useSaved ? savedVariant : requestedVariant;
@@ -255,6 +295,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (sending) return;
+      if (bird && interest.value === bird.name && !bird.validate()) return;
       if (!form.checkValidity()) { form.reportValidity(); return; }
       sending = true;
       updateContext();
