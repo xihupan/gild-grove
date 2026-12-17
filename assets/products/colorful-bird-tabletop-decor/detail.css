@@ -1,0 +1,115 @@
+.bird-page {--bird-border:1px solid var(--line)}
+.bird-page figure,.bird-page figcaption {margin:0}
+.bird-page button {cursor:pointer}
+.bird-intro {padding:32px 0 58px}
+.bird-page .breadcrumb {font-size:14px;margin-bottom:25px}
+.bird-hero {
+ display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;
+ grid-template-areas:"image title" "image copy" "image picker" "image facts" "image buttons" "image note";
+ grid-template-rows:auto auto auto auto auto 1fr;scroll-margin-top:22px
+}
+.bird-title {grid-area:title}
+.bird-page .eyebrow {font-size:12px;margin-bottom:10px;line-height:1.5}
+.bird-title h1 {font-size:clamp(38px,3.55vw,50px);line-height:1.08;margin:0 0 16px}
+.bird-intro-text {grid-area:copy;color:var(--muted);font-size:17px;line-height:1.55;max-width:53ch;margin:0 0 22px}
+.bird-figure {grid-area:image}
+#bird-zoom,.bird-options picture,.bird-figure picture,.bird-front picture {display:block}
+#bird-zoom {position:relative;cursor:zoom-in}
+.bird-hero img,.bird-split img {width:100%;height:auto;aspect-ratio:1;border-radius:5px}
+.bird-mag,#bird-dialog button {position:absolute;display:grid;place-items:center;top:15px;right:15px;width:42px;height:42px;border-radius:50%;background:#fffdf9f2;color:var(--ink)}
+.bird-figure figcaption {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;min-height:38px;font-size:15px;font-weight:600}
+#bird-pages:not([hidden]) {display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+#bird-pages button {display:grid;place-items:center;background:var(--white);color:var(--orange-dark);font-size:23px;line-height:1;width:36px;height:36px;border:var(--bird-border);border-radius:50%;padding:0}
+.bird-picker {grid-area:picker;padding-top:17px;border-top:var(--bird-border)}
+.bird-picker h2 {font:700 16px/1.4 var(--sans);margin:0 0 12px}
+.bird-options {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.bird-options a {display:block;text-align:center;position:relative;font-size:13px;font-weight:600;color:var(--muted)}
+.bird-options picture {padding:2px;border:2px solid transparent;border-radius:7px}
+.bird-options a:hover picture {border-color:var(--line)}
+.bird-options [aria-current] picture {border-color:var(--orange-dark)}
+.bird-options [aria-current] {font-weight:700;color:var(--orange-dark)}
+.bird-options [aria-current]::after {content:"✓";position:absolute;top:3px;right:3px;width:21px;height:21px;background:var(--orange-dark);color:white;border-radius:50%;border:1px solid white;line-height:19px;font-size:13px}
+.bird-options span {display:block;margin-top:4px}
+.bird-facts {grid-area:facts;margin:20px 0 22px;font-size:14px;border-top:var(--bird-border)}
+.bird-facts div {display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:var(--bird-border);font-weight:600}
+.bird-facts dt {color:var(--muted)}
+.bird-facts dd {margin:0;text-align:right}
+.bird-buttons {grid-area:buttons;display:grid;grid-template-columns:1.35fr 1fr;gap:12px}
+.bird-page :is(.bird-buttons,.compare-submit) .button {font-size:15px;min-height:52px;padding:10px 12px;text-align:center}
+.bird-buttons .button span,.compare-submit span {font-size:18px;line-height:1}
+.bird-note {grid-area:note;margin:12px 0 0;font-size:14px;color:var(--muted)}
+.bird-compare,.bird-related {background:var(--white);padding:62px 0}
+.bird-split {display:grid;grid-template-columns:minmax(0, .83fr) minmax(0,1.17fr);gap:56px}
+.bird-split h2,.bird-related h2 {font-size:clamp(31px,3vw,42px);margin-bottom:14px}
+.bird-split p:not(.eyebrow,[role=alert]) {color:var(--muted)}
+.bird-page .bird-front {width:min(90%,328px);margin:26px 0 0 7%}
+.bird-front figcaption {font-size:13px;text-align:center;color:var(--muted);padding:8px}
+#bird-order {align-self:start}
+.bird-table-top,.compare-line,.compare-submit {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bird-table-top {color:var(--muted);font-size:14px;font-weight:700;padding:0 0 12px}
+.bird-table-top span:last-child {width:94px;text-align:center}
+.compare-line {border-top:var(--bird-border);padding:12px 0}
+.compare-line a {display:flex;gap:16px;align-items:center;line-height:1.4}
+.compare-line a:hover strong {color:var(--orange-dark);text-decoration:underline}
+.compare-line small {display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.compare-line picture {width:72px;flex:none}
+.compare-line input {width:94px;height:46px;border:1px solid #bca998;border-radius:4px;background:var(--white);text-align:center;font-size:16px}
+.compare-line input[aria-invalid=true] {border-color:#ab350c}
+#bird-warning {color:#95290c;margin:12px 0}
+.compare-submit {border-top:var(--bird-border);padding-top:24px;flex-wrap:wrap}
+.compare-submit output {font-weight:700}
+.compare-submit .button {margin-left:auto;padding-inline:24px}
+.bird-faq {padding:58px 0}
+.bird-faq .bird-split {grid-template-columns:0.72fr 1.28fr}
+.bird-faq .faq-list summary {font-size:16px}
+.bird-faq .faq-list p {font-size:15px}
+.bird-related .section-heading {align-items:center}
+.bird-related .section-heading>* {margin:0}
+#bird-dialog {padding:0;border:0;border-radius:6px;max-width:94vw;max-height:94vh}
+#bird-dialog::backdrop {background:#1d1510bd}
+#bird-dialog button {border:0;font-size:27px}
+#bird-dialog img {width:min(800px,94vw,90vh);height:auto}
+@media(max-width:1080px) and (min-width:821px){
+ .bird-hero,.bird-split {column-gap:26px}
+ .bird-options {gap:6px}
+ .bird-page .bird-buttons .button {font-size:13px;padding-inline:6px}
+ .bird-split {grid-template-columns:.75fr 1.25fr}
+}
+@media(max-width:820px){
+ .bird-intro {max-width:568px;padding:22px 0 35px}
+ .bird-page .breadcrumb {gap:7px;margin-bottom:17px;font-size:12px}
+ .bird-hero {grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"title" "image" "picker" "buttons" "copy" "facts" "note"}
+ .bird-title h1 {font-size:clamp(31px,8.7vw,40px);line-height:1.09;margin:0 0 16px}
+ .bird-page .eyebrow {font-size:11px;margin-bottom:5px}
+ .bird-mag {top:10px;right:10px;width:36px;height:36px}
+ .bird-figure figcaption {font-size:14px;margin-top:6px}
+ #bird-pages:not([hidden]) {gap:7px;font-size:12px}
+ .bird-picker {padding-top:8px;border:none}
+ .bird-picker h2 {position:absolute;height:1px;width:1px;clip-path:inset(50%);overflow:hidden}
+ .bird-options {gap:4px}
+ .bird-options a {font-size:12px}
+ .bird-options picture {padding:1px}
+ .bird-options [aria-current]::after {height:16px;width:16px;font-size:10px;line-height:14px}
+ .bird-options span {margin-top:1px}
+ .bird-buttons {grid-template-columns:1fr;gap:0;margin:15px 0 8px}
+ .bird-page .bird-buttons .button {min-height:48px}
+ .bird-page .bird-buttons .button-outline {text-decoration:underline;text-underline-offset:4px;border:none;font-size:14px}
+ .bird-intro-text {font-size:16px;margin:0}
+ .bird-facts {margin:18px 0 5px;font-size:13px}
+ .bird-note {font-size:13px}
+ .bird-split,.bird-faq .bird-split {grid-template-columns:1fr;gap:12px;max-width:568px}
+ .bird-compare,.bird-faq,.bird-related {padding:40px 0}
+ .bird-front {display:none}
+ .bird-split p {font-size:15px}
+ .compare-line a {gap:10px}
+ .compare-line strong {font-size:14px}
+ .compare-line small {font-size:12px}
+ .compare-line picture {width:52px}
+ .compare-line input,.bird-table-top span:last-child {width:64px}
+ .compare-submit {gap:0;padding-top:17px}
+ .compare-submit output:not(:empty) {margin-bottom:12px}
+ .compare-submit .button {width:100%}
+ .bird-related .section-heading {flex-direction:column;align-items:start;gap:9px;margin-bottom:23px}
+ .bird-related .catalog-body h3 {font-size:18px}
+}
+@media(max-width:360px){.bird-options a{font-size:11px}.bird-related .new-arrivals-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
