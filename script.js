@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const url = new URL(link.href, location.href);
     if (url.protocol === 'mailto:') {
       trackInquiryEvent('contact_email_click', {contact_method: 'email'});
-    } else if (url.origin === location.origin && url.pathname === '/' && url.hash === '#contact') {
+    } else if (url.origin === location.origin && (url.pathname === '/' && ['#contact','#gg-form'].includes(url.hash) || ['#inquiry','#wholesale-inquiry'].includes(url.hash))) {
       trackInquiryEvent('wholesale_inquiry_click', {contact_method: 'form'});
     }
   });
@@ -141,6 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (link.dataset.keychainOption === variant?.id) link.setAttribute('aria-current', 'true');
         else link.removeAttribute('aria-current');
       });
+      document.dispatchEvent(new Event('gg:selection'));
       if (updateUrl) {
         const url = new URL(location.href);
         if (variant) url.searchParams.set('variant', variant.id);
@@ -185,7 +186,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Coffee Crow Building Block Set', 'Rose Highland Cow Building Block Set',
     'Heart-Holding Otter Building Block Set'
   ]);
-  const yarnHolderProducts = new Set(["Highland Cow Yarn Holder & Crochet Tool Organizer", "Sheep Yarn Holder & Crochet Tool Organizer", "Cat Yarn Holder & Crochet Tool Organizer"]);
+  const yarnHolderProducts = new Set(["Cat Yarn Holder & Crochet Tool Organizer", "Highland Cow Yarn Holder – Style B", "Highland Cow Yarn Holder – Style A", "Highland Cow Yarn Holder & Crochet Tool Organizer", "Owl Yarn Holder", "Sheep Yarn Holder & Crochet Tool Organizer", "Smiling Cat Yarn Holder","Highland Cow Yarn Holder & Crochet Tool Organizer", "Sheep Yarn Holder & Crochet Tool Organizer", "Cat Yarn Holder & Crochet Tool Organizer"]);
   const rabbitBasketProducts = new Set(["Double Bunny Basket Organizer", "Bunny Backpack Basket Holder"]);
   const updateContext = () => {
     if (!context) return;
@@ -241,7 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const query = new URLSearchParams(location.search);
       const requested = query.get('product');
       const requestedVariant = query.get('variant');
-      const mapped = Object.hasOwn(aliases, requested) ? aliases[requested] : requested;
+      const mapped = Object.prototype.hasOwnProperty.call(aliases, requested) ? aliases[requested] : requested;
       const useSaved = saved !== null && options.has(saved);
       interest.value = useSaved ? saved : (options.has(mapped) ? mapped : '');
       if (bird && interest.value === bird.name) bird.restore(query, useSaved);
@@ -275,13 +276,7 @@ document.addEventListener('DOMContentLoaded', () => {
       updateContext();
       remember();
     }));
-    // A general inquiry starts without an accidental product selection.
-    document.querySelectorAll('a[href="#contact"]:not([data-product])').forEach(link => link.addEventListener('click', () => {
-      interest.value = '';
-      selectionNotice = '';
-      updateContext();
-      remember();
-    }));
+    // In-page contact links retain a selection already made by the buyer.
   }
 
   const form = document.querySelector('[data-inquiry-form]');
@@ -324,7 +319,8 @@ document.addEventListener('DOMContentLoaded', () => {
         status.dataset.state = 'error';
         status.textContent = 'Your inquiry could not be sent. Your details are still here. Please try again or use the email link below.';
         const fallback = document.createElement('a');
-        fallback.href = 'mailto:sales@gildngrove.com';
+        fallback.href = document.querySelector('[data-gg-email]')?.href || 'mailto:sales@gildngrove.com';
+        fallback.setAttribute('data-gg-email','');
         fallback.textContent = 'Email sales@gildngrove.com';
         status.append(document.createElement('br'), fallback);
       } finally {

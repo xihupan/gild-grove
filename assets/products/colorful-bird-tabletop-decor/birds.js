@@ -9,12 +9,6 @@
   const invalid = 'Enter a whole number above zero, or leave the quantity blank.';
   const badLink = 'Check your selections. Please choose the bird designs again.';
   const positive = value => /^[0-9]+$/.test(value) && +value > 0 && Number.isSafeInteger(+value);
-  const quote = () => {
-    const u = new URL('/', location.href);
-    u.searchParams.set('product', name);
-    u.hash = 'contact';
-    return u;
-  };
   if (page) {
     const picker = [...page.querySelectorAll('[data-design]')];
     const zoom = document.querySelector('#bird-zoom');
@@ -56,9 +50,7 @@
       pages.querySelector('span').textContent = '1 / 2';
       intro.textContent = pick.dataset.copy;
       facts.textContent = pick.dataset.facts;
-      const u = quote();
-      u.searchParams.set('bird', key);
-      document.getElementById('bird-quote').href = u.href;
+      document.dispatchEvent(new Event('gg:selection'));
     }
     function restoreDesign() {
       const fragment = location.hash.slice(1);
@@ -120,7 +112,6 @@
     }
     function quantities(submit) {
       let total = 0, error = '', bad;
-      const u = quote();
       for (const el of order.querySelectorAll('input')) {
         el.removeAttribute('aria-invalid');
         if (el.value === '') continue;
@@ -129,7 +120,6 @@
           el.setAttribute('aria-invalid', 'true');
         } else {
           total += Number(el.value);
-          u.searchParams.set(el.name,String(Number(el.value)));
         }
       }
       if (submit && !total && !error) error = 'Enter at least one quantity or use the single-design quote button above.';
@@ -138,7 +128,7 @@
       document.getElementById('bird-total').textContent = !error && total ? 'Total: ' + total : '';
       if (!submit) return;
       if (error) (bad || order.querySelector('input')).focus();
-      else location.assign(u.href);
+      else { document.dispatchEvent(new Event('gg:selection')); document.querySelector('.gg-buy .gg-quote').click(); }
     }
     order.addEventListener('input',()=>quantities(false));
     order.addEventListener('submit',e=>{e.preventDefault();quantities(true);});

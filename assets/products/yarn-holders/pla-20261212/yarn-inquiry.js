@@ -1,6 +1,6 @@
 // These product forms keep the existing inquiry service and homepage unchanged.
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('[data-yarn-inquiry]').forEach(form => {
+  document.querySelectorAll('[data-yarn-inquiry], [data-gg-inquiry]').forEach(form => {
     const status = form.querySelector('[data-yarn-status]');
     const button = form.querySelector('[type="submit"]');
     const label = form.querySelector('[data-yarn-submit-label]');
