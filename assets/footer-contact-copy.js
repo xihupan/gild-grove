@@ -7,6 +7,14 @@
   const product = document.body.dataset.ggProduct;
   const canonical = $('link[rel="canonical"]')?.href || 'https://www.gildngrove.com/';
   const interest = $('#interest');
+  const springProducts = {"Easter Door Cover": ["Easter Door Cover", "https://www.gildngrove.com/products/easter-door-cover"], "Hanging Easter Egg Ornament": ["Hanging Easter Egg Ornament", "https://www.gildngrove.com/products/hanging-easter-egg-ornament"], "Mini Dried Flower Bouquet": ["Mini Dried Flower Bouquet", "https://www.gildngrove.com/products/mini-dried-flower-bouquet"]};
+  if (interest) {
+    Object.assign(products, springProducts);
+    const last = interest.querySelector('option[value="Multiple products"]');
+    for (const name of Object.keys(springProducts)) {
+      if (![...interest.options].some(o => o.value === name)) interest.add(new Option(name, name), last);
+    }
+  }
   const form = $('form.inquiry-form');
   const amount = $('#gg-qty');
   const quantity = form?.querySelector('[name=quantity]');
