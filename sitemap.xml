@@ -1,182 +1,44 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.gildngrove.com/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/privacy</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/collections/seasonal-gifts</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/pp-woven-halloween-pumpkin-decorations</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/black-pp-woven-halloween-pumpkin-decoration</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/collections/home-gift-decor</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/bohemian-woven-leaf-wall-hanging</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/vintage-cat-lady-resin-figurine</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/miniature-figurine-sets-in-tins</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/coffee-crow-building-block-set</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/rose-highland-cow-building-block-set</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/heart-holding-otter-building-block-set</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/2027-graduation-keychain</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/collections/animal-building-block-sets</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/highland-cow-squishy-orange</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/collections/3d-printed-animal-kits</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/sunflower-highland-cow-3d-printed-kit</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/scottish-highland-cow-bagpiper-3d-printed-kit</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/yorkshire-terrier-3d-printed-kit</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/highland-cow-yarn-holder</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/sheep-yarn-holder</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/cat-yarn-holder</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/double-bunny-basket-organizer</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/bunny-backpack-basket-holder</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-
-  <url>
-    <loc>https://www.gildngrove.com/collections/animal-yarn-holders</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/color-sorting-stacking-game</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/red-black-articulated-dragon</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/jesus-cross-projection-light</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/highland-cow-yarn-holder-style-b</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/smiling-cat-yarn-holder</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/owl-yarn-holder</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/colorful-bird-tabletop-decor</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/easter-door-cover</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/hanging-easter-egg-ornament</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.gildngrove.com/products/mini-dried-flower-bouquet</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
+<url><loc>https://www.gildngrove.com/</loc></url>
+<url><loc>https://www.gildngrove.com/collections/home-gift-decor</loc></url>
+<url><loc>https://www.gildngrove.com/collections/new-arrivals</loc></url>
+<url><loc>https://www.gildngrove.com/collections/home-decor</loc></url>
+<url><loc>https://www.gildngrove.com/collections/charms-keepsakes</loc></url>
+<url><loc>https://www.gildngrove.com/collections/craft-kits-play</loc></url>
+<url><loc>https://www.gildngrove.com/collections/seasonal-gifts</loc></url>
+<url><loc>https://www.gildngrove.com/collections/easter-spring</loc></url>
+<url><loc>https://www.gildngrove.com/collections/animal-building-block-sets</loc></url>
+<url><loc>https://www.gildngrove.com/collections/3d-printed-animal-kits</loc></url>
+<url><loc>https://www.gildngrove.com/products/colorful-bird-tabletop-decor</loc></url>
+<url><loc>https://www.gildngrove.com/products/punk-robot-bag-charms</loc></url>
+<url><loc>https://www.gildngrove.com/products/color-pop-robot-bag-charms</loc></url>
+<url><loc>https://www.gildngrove.com/products/dark-wood-robot-bag-charms</loc></url>
+<url><loc>https://www.gildngrove.com/products/zodiac-robot-bag-charms</loc></url>
+<url><loc>https://www.gildngrove.com/products/mini-robot-bag-charms</loc></url>
+<url><loc>https://www.gildngrove.com/products/diamond-painting-corner-bookmarks</loc></url>
+<url><loc>https://www.gildngrove.com/products/mini-dried-flower-bouquet</loc></url>
+<url><loc>https://www.gildngrove.com/products/wooden-punk-robot-fridge-magnets</loc></url>
+<url><loc>https://www.gildngrove.com/products/2027-clover-heart-keychain</loc></url>
+<url><loc>https://www.gildngrove.com/products/sunflower-highland-cow-3d-printed-kit</loc></url>
+<url><loc>https://www.gildngrove.com/products/easter-diamond-painting-kits</loc></url>
+<url><loc>https://www.gildngrove.com/products/double-bunny-basket-organizer</loc></url>
+<url><loc>https://www.gildngrove.com/products/vintage-cat-lady-resin-figurine</loc></url>
+<url><loc>https://www.gildngrove.com/products/2027-graduation-keychain</loc></url>
+<url><loc>https://www.gildngrove.com/products/hanging-easter-egg-ornament</loc></url>
+<url><loc>https://www.gildngrove.com/products/bunny-backpack-basket-holder</loc></url>
+<url><loc>https://www.gildngrove.com/products/miniature-figurine-sets-in-tins</loc></url>
+<url><loc>https://www.gildngrove.com/products/scottish-highland-cow-bagpiper-3d-printed-kit</loc></url>
+<url><loc>https://www.gildngrove.com/products/heart-holding-otter-building-block-set</loc></url>
+<url><loc>https://www.gildngrove.com/products/rose-highland-cow-building-block-set</loc></url>
+<url><loc>https://www.gildngrove.com/products/coffee-crow-building-block-set</loc></url>
+<url><loc>https://www.gildngrove.com/products/pp-woven-halloween-pumpkin-decorations</loc></url>
+<url><loc>https://www.gildngrove.com/products/yorkshire-terrier-3d-printed-kit</loc></url>
+<url><loc>https://www.gildngrove.com/products/black-pp-woven-halloween-pumpkin-decoration</loc></url>
+<url><loc>https://www.gildngrove.com/products/highland-cow-squishy-orange</loc></url>
+<url><loc>https://www.gildngrove.com/products/easter-door-cover</loc></url>
+<url><loc>https://www.gildngrove.com/products/red-black-articulated-dragon</loc></url>
+<url><loc>https://www.gildngrove.com/products/color-sorting-stacking-game</loc></url>
+<url><loc>https://www.gildngrove.com/about</loc></url>
+<url><loc>https://www.gildngrove.com/privacy</loc></url>
 </urlset>

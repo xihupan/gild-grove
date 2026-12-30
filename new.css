@@ -1,0 +1,99 @@
+:root{--sage:#e8eddf;--brown:#895a2b;--oat:#f3efe5;--pad:6vw}
+html{scrollbar-width:none;scroll-behavior:auto}
+nav{gap:2.23vw;font-size:16px}.tools{font-size:16px}
+#topbar .active{border-bottom:1px solid currentColor}
+.types{padding-top:0}.typePic{aspect-ratio:1}
+.scene{background:url(assets/collections.webp) no-repeat;background-size:200.8% auto}
+.scene0{background-position:0 0}.scene1{background-position:100% 0}.scene2{background-position:0 100%}.scene3{background-position:100% 100%}
+#hands{margin-bottom:5.1vw}#hands .studio{background:#edefe3}
+.arrivalsBar{margin-bottom:4.5vw}.secondary{padding-top:72px}
+.secondary>#collections:first-child{padding-top:3.85vw}
+.listings,.order{padding-bottom:78px}
+.listHead,.classNav,.fulltabs,.find,.bread,.share,.filmstrip,.ranges,.selTitle,.chosenLabel,.buybar,.stepper>div:last-child,.underbuy,.amount>div,.rule,.send,.send a,.shorttabs{display:flex;align-items:center}
+.listHead,.classNav,.bread,.selTitle,.stepper>div:last-child,.amount>div,.shorttabs{justify-content:space-between}
+.listHead{margin:3.55vw 0 24px;align-items:center}
+.listHead h1{font-size:clamp(40px,4.45vw,76px);letter-spacing:-.05em}
+.find{gap:12px;font-size:15px;line-height:1.65;border-bottom:1px solid #8b927f;color:var(--sub);padding:9px 4px;min-width:274px}.find .icon{width:20px}
+.classNav{border-bottom:1px solid var(--rule);margin-bottom:30px;font-size:15px;color:var(--sub)}
+.fulltabs{gap:2.1vw}.fulltabs a{padding:13px 0 15px}.fulltabs a.on{color:var(--ink);font-weight:bold;box-shadow:0 2px 0 var(--ink)}
+.merch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 1.75vw}
+.gift{display:block;align-self:start}.frame{aspect-ratio:1;display:block;overflow:hidden;border-radius:3px;background:var(--oat);padding:3.2%}.inside,.shotbox{display:block;width:100%;height:100%;overflow:hidden}
+.gift strong{font-weight:700;display:block;margin:13px 0 4px;font-size:17px;letter-spacing:-.025em;line-height:1.32}
+.gift small,.filmstrip small,.selTitle span,.amount small{display:block;color:var(--sub);font-size:15px;line-height:1.43}
+.cropbag img{transform:scale(1.22);transform-origin:65% 8%}
+.booklife,.flowerlife{background-image:url(assets/the-edit.webp);background-size:301% auto;background-position:100% 43%}.flowerlife{background-position:0% 59%}
+.also{margin-top:58px;border-top:1px solid var(--rule);padding-top:44px}.also h2{margin-bottom:32px}
+.bread{padding:26px 0 29px;font-size:15px;color:var(--sub)}.bread em{margin:0 12px;color:#a39e8e;font-style:normal}.share{gap:6px}.share .icon,.send a .icon{width:18px;height:18px}.desktop{display:inline}.phone,.shorttabs{display:none}
+.product6{padding-bottom:70px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:5.3vw;align-items:start}
+.visual{width:100%;aspect-ratio:1;position:relative;border-radius:4px;overflow:hidden;background:var(--oat)}
+.shotbox img{object-fit:contain}.shotbox.cropbag img{object-fit:cover}
+.glass{display:grid;place-items:center;width:42px;height:42px;background:var(--paper);border-radius:50%;position:absolute;right:15px;bottom:15px}
+.filmstrip{gap:12px;margin-top:17px}.filmstrip>button{padding:3px;width:74px;height:74px;background:var(--oat);border-radius:3px}.filmstrip>button[aria-pressed=true]{outline:1.5px solid var(--ink)}.filmstrip small{margin-left:auto}
+.config{padding-top:3px}.config h1{font-size:clamp(42px,3.88vw,68px);text-wrap:initial;letter-spacing:-.045em}
+.config .specs{margin-top:12px;color:var(--sub);font-size:16px}
+.ranges{margin-top:17px;gap:2vw;font-size:15px;border-bottom:1px solid var(--rule);color:var(--sub)}
+.ranges a{padding:10px 0 12px}.ranges a.current{font-weight:bold;color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.selTitle{font-weight:700;font-size:16px;margin:23px 0 12px}.selTitle span{font-size:14px;font-weight:400}
+.skus{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 10px}.skus.many{grid-template-columns:repeat(8,minmax(0,1fr));gap:8px 5px}.skus button{border:1.5px solid transparent;line-height:1.2;padding:3px 3px 4px;border-radius:3px;text-align:center;min-width:0}
+.skus .chosen{outline:1px solid var(--ink);border-color:var(--ink);background:var(--sage);font-weight:bold}.skus button img{aspect-ratio:1;height:auto;object-fit:contain;border-radius:1px}
+.skus button span{display:block;margin-top:5px;font-size:14px}.many button span{font-size:12px}
+.chosenLabel{gap:7px;font-size:15px;font-weight:bold;color:var(--brown);margin-top:14px}.chosenLabel .icon{width:18px;stroke-width:2}
+.hint{padding:12px 15px;border-left:2px solid #ad8656;background:var(--oat);font-size:15px;margin-top:15px}
+.buybar{align-items:flex-end;gap:16px;margin-top:22px}
+.stepper{width:35%}.stepper>div:last-child{height:50px;border-radius:4px;border:1px solid #909987;padding-inline:15px}.stepper b,.amount b{font-weight:400}
+.qtyline{font-weight:bold;font-size:14px;margin-bottom:6px}.qtyline span{display:none}
+.buybar .primary{flex:1;height:50px;gap:10px}.buybar .primary .icon{width:19px}
+.underbuy{margin-top:21px}.underbuy .under{padding-bottom:4px;gap:8px}.underbuy .icon{width:18px}
+.acc{border-top:1px solid var(--rule);margin-top:28px}.acc summary{padding:16px 0;font-size:16px;font-weight:400}
+.order .listHead{margin-bottom:40px}.request6{display:grid;grid-template-columns:1.15fr 1fr;gap:5vw;align-items:start}
+.basket>h3{padding:0 0 16px;border-bottom:1px solid var(--rule)}.entry{display:flex;align-items:center;gap:21px;padding:21px 0;border-bottom:1px solid var(--rule)}.entry img{height:100px;width:100px;object-fit:contain;border-radius:3px}
+.which{flex:1}.which p,.panel6 p,.rule p{color:var(--sub);font-size:15px;margin:4px 0 0}.which button{font-size:14px;margin-top:10px;text-decoration:underline;text-underline-offset:4px}
+.amount{width:112px;text-align:center}.amount>div{border:1px solid #9fa38c;border-radius:3px;height:40px;padding:0 12px}.amount small{margin-top:5px;font-size:14px}
+.rule{background:var(--sage);padding:21px 24px;margin-top:26px;align-items:flex-start;gap:15px;font-size:16px}.rule p{max-width:48ch}.rule .icon{margin-top:1px}
+.panel6{background:var(--oat);padding:35px 37px 38px}.panel6 h2{font-size:36px}.panel6 p{max-width:45ch;margin-top:12px}.panel6 label{display:block;margin-top:19px}.panel6 label span{font-weight:400}.panel6 input,.panel6 textarea{display:block;font-size:15px;font-weight:400;width:100%;background:#fffdf8;border:1px solid #bbbcae;border-radius:3px;padding:12px;margin-top:6px;resize:none}
+.sender6{display:grid;grid-template-columns:.93fr 1.2fr;gap:14px}
+.send{margin-top:25px;justify-content:space-between;gap:10px}.send a{font-size:15px;gap:6px}.send .primary{gap:15px}
+@media(max-width:720px){
+ :root{--pad:5vw}
+ .secondary{padding-top:62px}
+ .arrivalsBar{margin-bottom:32px}.types{padding-top:0}.secondary>#collections:first-child{padding-top:31px}
+ .categoryRow .pieceTitle{font-size:14px;gap:2px}.categoryRow .pieceTitle .icon{width:14px}
+ #hands{margin-bottom:38px}
+ .listHead{margin:26px 0 14px}.listHead h1{font-size:36px}
+ .find,.fulltabs,.desktop{display:none}.phone{display:inline}.shorttabs{display:flex;gap:11px;font-weight:700;color:var(--ink)}.shorttabs .icon{width:17px;height:17px}
+ .classNav{font-size:14px;margin-bottom:20px;padding:7px 0 13px}
+ .merch{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 13px}
+ .gift strong{font-size:15px;margin-top:10px}.gift small{font-size:13px}
+ .also{margin-top:29px;padding-top:24px}.also h2{margin-bottom:23px}
+ .bread{padding:15px 0 16px;font-size:14px}.layout{display:block}
+ .photoArea{position:relative}.visual{height:clamp(185px,30dvh,280px);aspect-ratio:auto;width:100%}
+ .filmstrip{display:none}.glass{width:34px;height:34px;right:9px;bottom:9px}.glass .icon{width:18px}
+ .photoArea:has(.cropbag) .visual{height:clamp(205px,32dvh,295px)}
+ .visual .cropbag img{object-position:50% 34%;transform:scale(1);transform-origin:65% 9%}
+ .photoArea:has(.filmstrip):after{content:"";position:absolute;bottom:11px;width:6px;height:6px;left:calc(50% - 8px);border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px #fff6,11px 0 0 0 #ffffffce,11px 0 0 1px #20312840}
+ .config{padding:0;margin-top:18px}.config h1{font-size:31px;line-height:1.08;text-wrap:balance}
+ .config .specs{font-size:14px;margin-top:7px}.ranges{font-size:14px;justify-content:space-between;gap:0;margin-top:7px}
+ .ranges a{padding:9px 0}.selTitle{font-size:14px;margin:15px 0 8px}.selTitle span{font-size:13px}
+ .skus{gap:5px 7px}.skus button{padding:2px 2px 3px}.skus.many{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.skus.many img{height:51px}
+ .skus button span{font-size:12px;margin-top:3px}
+ .chosenLabel{font-size:14px;margin-top:9px;gap:5px}.chosenLabel .icon{width:16px}
+ .buybar{position:fixed;bottom:0;left:0;right:0;margin:0;background:var(--paper);z-index:7;border-top:1px solid var(--rule);box-shadow:0 -7px 12px #2e301405;padding:9px var(--pad) 13px;gap:12px}
+ .qtyline{font-size:13px;white-space:nowrap;line-height:1.35;margin-bottom:6px}.qtyline span{display:inline;font-weight:bold;color:var(--brown);margin-left:8px}
+ .stepper{width:40%}.stepper>div:last-child{height:46px}.buybar .primary{height:46px;min-height:46px;padding:0 8px;gap:6px}
+ .product6{padding-bottom:120px}.hint{font-size:14px;padding:9px 12px;margin-top:11px}
+ .underbuy{margin-top:15px}.acc{margin-top:18px}.acc summary{font-size:15px}.order .listHead{margin-bottom:25px}.order .listHead .under{font-size:13px;gap:3px}
+ .order .listHead h1{font-size:32px}.order .listHead .under .icon{width:15px}
+ .request6{display:block}.basket>h3{font-size:14px;padding-bottom:9px}
+ .entry img{width:70px;height:70px}.entry{padding:15px 0;gap:11px}.which h3{font-size:14px}.which p,.rule p{font-size:13px}.which button{font-size:12px;margin-top:7px}.amount{width:83px;font-size:14px}.amount>div{padding:0 8px;height:34px}.amount small{font-size:12px}
+ .rule{padding:14px 13px;gap:10px;margin-top:19px;font-size:14px}.rule .icon{width:19px;height:19px}
+ .panel6{margin-top:23px;padding:19px 16px}.panel6 h2{font-size:26px}.panel6 p{font-size:14px;margin-top:7px}.sender6{display:block}
+ .panel6 input,.panel6 textarea{font-size:16px}.send .primary{padding:10px 12px;gap:7px}
+}
+@media(max-width:720px){
+.config:has(.ranges){margin-top:14px}
+.config:has(.ranges) .ranges{margin-top:4px}
+.config:has(.ranges) .selTitle{margin-top:10px}
+.config:has(.ranges) .chosenLabel{margin-top:5px}
+.config:has(.ranges) .skus{row-gap:3px}
+.skus.many{row-gap:5px}.skus.many img{height:46px}
+}

@@ -1,3 +1,30 @@
+# Gild & Grove V6.0 RC3
+
+This repository serves the public catalog at https://www.gildngrove.com/.
+Run both commands from the repository root.
+
+```sh
+sh tools/build-static.sh
+node tests/inquiry-regression.cjs
+```
+
+Cloudflare Pages runs the shell build and serves only `dist/`. The root HTML,
+scripts, styles and asset directories are the release source. Keep the
+version query strings in sync when changing JS or CSS. Never deploy the private
+preview archive or the repository root. The contact adapter only accepts the
+canonical production origin. The tests use an offline channel and mocked fetch.
+
+For this release, sitemap.xml contains 41 public URLs. Keep /inquiry and the
+custom 404 out of the sitemap. Old removed products and the retired yarn-holder
+collection should return 404. Verify the sitemap and page headers after release.
+
+The previous production commit was 1e6156393277e15762c7cc0178d0723b34bb0d41.
+For a rollback, use its successful production deployment or revert the release
+on top of the latest reviewed branch. Historical tests under tests/legacy
+belong to that older checkout. The notes below describe previous releases.
+
+---
+
 # Gild & Grove
 
 Static English product showcase and wholesale inquiry website for Gild & Grove.

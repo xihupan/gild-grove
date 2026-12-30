@@ -1,0 +1,57 @@
+{
+  "source": "xihupan/gild-grove",
+  "sourceRef": "1e6156393277e15762c7cc0178d0723b34bb0d41",
+  "note": "仓库站点地图中的商品路径与目标基线对照。执行时重新比对最新版本及实际部署，不能当成可直接发布的重定向文件。",
+  "retain": [
+    "/products/2027-graduation-keychain",
+    "/products/black-pp-woven-halloween-pumpkin-decoration",
+    "/products/bunny-backpack-basket-holder",
+    "/products/coffee-crow-building-block-set",
+    "/products/color-sorting-stacking-game",
+    "/products/colorful-bird-tabletop-decor",
+    "/products/double-bunny-basket-organizer",
+    "/products/easter-door-cover",
+    "/products/hanging-easter-egg-ornament",
+    "/products/heart-holding-otter-building-block-set",
+    "/products/highland-cow-squishy-orange",
+    "/products/mini-dried-flower-bouquet",
+    "/products/miniature-figurine-sets-in-tins",
+    "/products/pp-woven-halloween-pumpkin-decorations",
+    "/products/red-black-articulated-dragon",
+    "/products/rose-highland-cow-building-block-set",
+    "/products/scottish-highland-cow-bagpiper-3d-printed-kit",
+    "/products/sunflower-highland-cow-3d-printed-kit",
+    "/products/vintage-cat-lady-resin-figurine",
+    "/products/yorkshire-terrier-3d-printed-kit"
+  ],
+  "removeFromCatalog": [
+    "/products/bohemian-woven-leaf-wall-hanging",
+    "/products/cat-yarn-holder",
+    "/products/highland-cow-yarn-holder",
+    "/products/highland-cow-yarn-holder-style-b",
+    "/products/jesus-cross-projection-light",
+    "/products/owl-yarn-holder",
+    "/products/sheep-yarn-holder",
+    "/products/smiling-cat-yarn-holder"
+  ],
+  "newProposedPaths": [
+    "/products/2027-clover-heart-keychain",
+    "/products/color-pop-robot-bag-charms",
+    "/products/dark-wood-robot-bag-charms",
+    "/products/diamond-painting-corner-bookmarks",
+    "/products/easter-diamond-painting-kits",
+    "/products/mini-robot-bag-charms",
+    "/products/punk-robot-bag-charms",
+    "/products/wooden-punk-robot-fridge-magnets",
+    "/products/zodiac-robot-bag-charms"
+  ],
+  "legacyOtherRoutes": [
+    "/",
+    "/privacy",
+    "/collections/seasonal-gifts",
+    "/collections/home-gift-decor",
+    "/collections/animal-building-block-sets",
+    "/collections/3d-printed-animal-kits",
+    "/collections/animal-yarn-holders"
+  ]
+}
