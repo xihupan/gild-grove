@@ -21,4 +21,5 @@ for task_optional_file in _redirects; do
     cp "$task_source_root/$task_optional_file" "$task_output/$task_optional_file"
   fi
 done
+node "$task_source_root/tools/retired-routes.cjs"
 printf '%s\n' 'Static release prepared in dist.'

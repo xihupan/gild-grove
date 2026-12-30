@@ -16,7 +16,7 @@ canonical production origin. The tests use an offline channel and mocked fetch.
 
 For this release, sitemap.xml contains 41 public URLs. Keep /inquiry and the
 custom 404 out of the sitemap. Old removed products and the retired yarn-holder
-collection should return 404. Verify the sitemap and page headers after release.
+collection return 410 via the narrowly scoped Pages handler. Verify the sitemap and page headers after release.
 
 The previous production commit was 1e6156393277e15762c7cc0178d0723b34bb0d41.
 For a rollback, use its successful production deployment or revert the release
