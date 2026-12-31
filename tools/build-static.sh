@@ -9,7 +9,7 @@ if [ -e "$task_output" ]; then
   rm -rf "$task_output"
 fi
 mkdir -p "$task_output"
-for task_file in index.html 404.html about.html privacy.html inquiry.html new.css rc.css catalog.js inquiry.js contact.js shop.js robots.txt sitemap.xml; do
+for task_file in index.html 404.html about.html privacy.html inquiry.html new.css rc.css catalog.js inquiry.js contact.js shop.js robots.txt sitemap.xml favicon.ico apple-touch-icon.png; do
   cp "$task_source_root/$task_file" "$task_output/$task_file"
 done
 for task_directory in assets products collections; do
@@ -21,5 +21,6 @@ for task_optional_file in _redirects; do
     cp "$task_source_root/$task_optional_file" "$task_output/$task_optional_file"
   fi
 done
+node "$task_source_root/tools/site-icons.cjs"
 node "$task_source_root/tools/retired-routes.cjs"
 printf '%s\n' 'Static release prepared in dist.'
